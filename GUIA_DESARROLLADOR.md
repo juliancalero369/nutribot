@@ -162,8 +162,8 @@ Salida esperada de `--diagnostico`:
  [OK] API de Gemini: modelo gemini-flash-latest disponible (...)
 ```
 
-Con `--diagnostico --motor claude-code` la última línea comprueba Claude Code y con `--motor api`
-la API de Claude.
+Con `--diagnostico --motor claude-code` se comprueba Claude Code con un turno real mínimo (sesión
+de la suscripción y respuesta JSON; gasta muy poco de su uso) y con `--motor api`, la API de Claude.
 
 Opciones de `bot_agent.py`:
 

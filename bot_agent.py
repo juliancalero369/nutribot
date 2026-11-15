@@ -591,8 +591,12 @@ class AgenteClaudeCode(AgenteNutricional):
     """Mismo agente, pero cada turno lo procesa Claude Code (`claude -p`) con la suscripción del usuario.
 
     Claude Code corre sin herramientas, con --safe-mode (sin CLAUDE.md, plugins ni hooks) y en una
-    carpeta temporal propia; la conversación continúa entre turnos con --resume.
+    carpeta temporal propia; la conversación continúa entre turnos con --resume. El prompt del sistema
+    va en un archivo y el mensaje por la entrada estándar: así el texto con saltos de línea, comillas,
+    & o % no pasa por la línea de comandos (que se rompe si 'claude' es un claude.cmd de npm).
     """
+
+    ARCHIVO_PROMPT: Final[str] = "prompt_sistema.txt"
 
     def __init__(self, modelo: str | None = None, config_modelo: ConfigModelo | None = None,
                  config_solver: ConfigSolver | None = None, esfuerzo: str = ESFUERZO_DEFECTO,
@@ -605,6 +609,7 @@ class AgenteClaudeCode(AgenteNutricional):
         self.ejecutable = ejecutable
         self.timeout_s = timeout_s
         self.carpeta = Path(tempfile.mkdtemp(prefix="miku_"))
+        (self.carpeta / self.ARCHIVO_PROMPT).write_text(PROMPT_CLAUDE_CODE, encoding="utf-8")
         self.sesion: str | None = None
         super().__init__(modelo or "Claude Code (suscripción)", config_modelo, config_solver, esfuerzo,
                          resumen_llm, mostrar)
@@ -617,19 +622,21 @@ class AgenteClaudeCode(AgenteNutricional):
     def _claude(self, texto: str) -> dict[str, Any]:
         """Envía un mensaje a la sesión y devuelve {accion, mensaje, datos?}."""
         comando = [self.ejecutable, "-p", "--output-format", "json", "--tools", "", "--safe-mode",
-                   "--effort", self.esfuerzo, "--system-prompt", PROMPT_CLAUDE_CODE,
-                   "--json-schema", json.dumps(ESQUEMA_CLAUDE_CODE, ensure_ascii=False)]
+                   "--effort", self.esfuerzo, "--system-prompt-file", self.ARCHIVO_PROMPT,
+                   "--json-schema", json.dumps(ESQUEMA_CLAUDE_CODE, ensure_ascii=True)]
         if self.modelo_cli:
             comando += ["--model", self.modelo_cli]
         nueva = self.sesion is None
         sesion = self.sesion or str(uuid.uuid4())
-        comando += ["--session-id" if nueva else "--resume", sesion, texto]
+        comando += ["--session-id" if nueva else "--resume", sesion]
         try:
-            proceso = subprocess.run(comando, cwd=self.carpeta, capture_output=True, text=True, encoding="utf-8",
-                                     errors="replace", timeout=self.timeout_s,
+            proceso = subprocess.run(comando, input=texto, cwd=self.carpeta, capture_output=True, text=True,
+                                     encoding="utf-8", errors="replace", timeout=self.timeout_s,
                                      creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
         except subprocess.TimeoutExpired as exc:
             raise ErrorClaudeCode(f"Claude Code no respondió en {self.timeout_s:.0f} s.") from exc
+        except OSError as exc:                     # no se puede ejecutar: ruta inválida, permisos, antivirus
+            raise ErrorClaudeCode(f"No se pudo ejecutar Claude Code ({self.ejecutable}): {exc}") from exc
         try:
             salida = json.loads(proceso.stdout)
         except json.JSONDecodeError:
@@ -818,9 +825,22 @@ def modo_diagnostico(motor: str, modelo: str | None, config_solver: ConfigSolver
             print(" [X]  No se encontró 'claude' (Claude Code). Instálelo o defina NUTRI_CLAUDE.")
             estado = 1
         else:
-            version = subprocess.run([ruta, "--version"], capture_output=True, text=True, encoding="utf-8",
-                                     errors="replace", timeout=60).stdout.strip()
-            print(f" [OK] Claude Code: {version}  ({ruta}) · usa la sesión iniciada con tu suscripción")
+            try:
+                version = subprocess.run([ruta, "--version"], capture_output=True, text=True, encoding="utf-8",
+                                         errors="replace", timeout=60).stdout.strip()
+                print(f" [OK] Claude Code: {version}  ({ruta})")
+                # Turno real mínimo: comprueba la sesión de la suscripción y la respuesta JSON del esquema.
+                agente = AgenteClaudeCode(modelo, timeout_s=120)
+                salida = agente._claude("Diagnóstico técnico: responde con accion 'responder' y mensaje 'ok'.")
+                print(f" [OK] Sesión de Claude Code: respondió '{str(salida.get('mensaje', ''))[:40]}' "
+                      "con el formato esperado (usa tu suscripción)")
+            except (subprocess.TimeoutExpired, OSError) as exc:
+                estado = 1
+                print(f" [X]  Claude Code no responde ({ruta}): {exc}")
+            except ErrorClaudeCode as exc:
+                estado = 1
+                print(f" [X]  Claude Code: {exc}")
+                print("      Abra 'claude' y use /login si la sesión no está iniciada.")
         print(_linea("="))
         return estado
     if motor == "gemini":
