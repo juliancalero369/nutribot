@@ -1,0 +1,5 @@
+﻿perfil,descripcion,bmr_kcal,get_kcal,meta_kcal,proteina_min_g,sodio_max_mg,estado,costo_usd,pct_sbu_diario,energia_kcal,proteina_g,grasa_pct_E,azucares_libres_pct_E,sodio_mg,n_alimentos,grupos_mddw,compuestos_cubiertos,tiempo_s,compuestos_no_cubiertos
+P1,Hombre estudiante atleta,1762.5,3040.3,3440.3,120.0,2000.0,optimo,2.2018,13.7,3268.3,120.0,20.99,3.65,899.8,26,9,21,0.044,
+P2,Mujer estudiante activa,1319.0,2275.3,2275.3,48.1,2000.0,optimo,1.4939,9.3,2161.5,80.1,15.0,0.9,733.4,21,9,21,0.041,
+P3,Mujer vegetariana,1266.5,1741.4,1741.4,49.8,2000.0,optimo,1.0919,6.8,1654.4,65.2,15.0,1.17,607.9,18,8,20,0.041,Omega-3
+P4,Hombre adulto mayor hipertenso,1540.0,1848.0,1548.0,98.4,1500.0,optimo,1.6313,10.15,1595.5,98.4,23.02,1.22,764.3,17,9,21,0.039,

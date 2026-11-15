@@ -1,0 +1,11 @@
+# Asistente nutricional MILP - dependencias de Python (3.10 a 3.13)
+# ZIMPL y SCIP NO se instalan con pip: son binarios de SCIPOptSuite (ver GUIA_DESARROLLADOR.md).
+
+# SDK oficial de la API de Claude (fallbacks del servidor y output_config)
+anthropic>=1.15,<2.0
+
+# SDK de OpenAI: cliente de la API de Gemini (Google AI Studio, modo compatible con OpenAI)
+openai>=1.40,<4.0
+
+# Pruebas automáticas (opcional, recomendado)
+pytest>=8.0

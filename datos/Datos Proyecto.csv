@@ -1,0 +1,96 @@
+1. Nombre del producto,2. Categoría General,3. Precio unitario ($/kg o $/L),4. Tamaño de porción,5. Calorías (kcal),6. Proteínas (g),7. Grasas (g),8. Carbohidratos (g),9. Sodio (mg),Hierro,Fosforo,Calcio,Potasio,Zinc,Magnesio,Fibra,Colina,Probioticos,Omega-3,Omega-9,Yodo,Glucosinolatos,Pectina,Nitratos,Vit K,Bromelina,Citrulina,Papaina,Complejo B,Antioxidantes,10. Otros Micronutrientes
+Aceite de Girasol (Girasoli),Aceites,$ 3.66 / L,100 ml,828,0,92,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Vit E alta concentración
+Aceite de Oliva (Extra Virgen),Aceites,$ 12.00 / L,100 ml,884,0,100,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,"Omega 9 (Oleico), Polifenoles"
+Acelga (Cocida sin sal),Verduras,$ 1.50 / kg,100 g,24.76,1.88,0.08,4.13,179,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"K: 549mg, Vit A: 306µg"
+Aguacate (Variedad Fuerte),Verduras,$ 0.78 / kg,100 g,160,2,15,9,7,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"K: 485mg, Vit E"
+Ají Rojo (Rocoto),Verduras,$ 0.71 / kg,100 g,46.68,1.87,0.44,8.81,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Vit C: 143.70mg (Pico máximo)
+Ajo Fresco (Pelado),Verduras,$ 2.42 / kg,100 g,162.18,6.36,0.5,33.06,17,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"K: 401mg, Vit C: 31.20mg"
+Arándanos,Frutas,$ 8.00 / kg,100 g,57,0.7,0.3,14.5,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Antocianinas y antioxidantes
+Arroz Blanco (Oso/Gustadina),Alacena - Arroz,$ 1.17 / kg,100 g,360,7,1,79,5,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Fe: 0.8mg, P: moderado"
+Arveja Blanca,Alacena - Granos,$ 0.82 / kg,100 g,341,24.5,1.2,60,15,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Fe: 4.4mg, K: 981mg"
+Atún en Aceite (Van Camp's),Conservas,$ 8.80 / kg,100 g,271,21,20,0.5,400,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,"Fe: 1.5mg, Ácidos grasos Omega-3"
+Avena (Quaker),Alacena - Coladas,$ 2.50 / kg,100 g,379,13,6.5,67,5,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Fe: 4.7mg, Zn: 3.9mg, Fibra dietaria"
+Azúcar Blanca (San Carlos),Endulzantes,$ 1.31 / kg,100 g,387,0,0,100,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Calorías vacías absolutas
+Azúcar Morena,Endulzantes,$ 1.40 / kg,100 g,377,0.1,0,97,28,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Fe: 0.7mg, K: 133mg"
+Banana (Guineo),Frutas,$ 0.80 / kg,100 g,89,1,0.3,23,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,K: 358mg (Alto valor muscular)
+Brócoli,Verduras,$ 0.80 / kg,100 g,34,2.8,0.4,6.6,33,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Vit C: 89mg, K: 316mg, Ca: 47mg"
+Canguil (Maíz),Alacena - Granos,$ 2.00 / kg,100 g,387,13,5,77,8,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Fibra alta: 15g
+Carne Molida de Res,Frescos - Carnes,$ 11.93 / kg,100 g,250,26,15,0,65,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Fe: 2.6mg (Hemo de alta absorción)
+Cebolla Paiteña,Verduras,$ 0.31 / kg,100 g,40,1.1,0.1,9.3,4,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Vit C: 7.4mg, K: 146mg, Quercetina"
+Cebolla Perla,Verduras,$ 0.40 / kg,100 g,40,1.1,0.1,9.3,4,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Vit C: 7.4mg, K: 146mg"
+Cerdo en Pie / Faenamiento,Frescos - Carnes,$ 2.05 / kg,100 g,242,26,14,0,55,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,"Tiamina B1, Zn: 2.3mg, Fe: 0.9mg"
+Champiñones (Frescos),Hongos,$ 6.00 / kg,100 g,22,3.1,0.3,3.3,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Selenio celular, Ergosterol"
+Chibil (Masa de maíz),Panadería,$ 3.50 / kg,100 g,261.2,4.54,17.64,21.07,461,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Ca: 52mg, Fe: 2.79mg, Zn: 0.92mg"
+Chuleta de Cerdo,Frescos - Carnes,$ 7.06 / kg,100 g,231,24,14,0,60,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,"Tiamina B1 alta, Zn"
+Col de Milán,Verduras,$ 1.10 / kg,100 g,25,1.3,0.1,5.8,18,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Vit C: 36mg, K: 170mg"
+Coliflor,Verduras,$ 0.50 / kg,100 g,25,1.9,0.3,5,30,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,"Glucosinolatos protectores, Vit C"
+Comino (Polvo),Condimentos,$ 15.00 / kg,100 g,375,17.8,22.2,44.2,168,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Fe: 66mg (Alto en laboratorio)
+Crema de Leche,Lácteos - Grasas,$ 6.00 / L,100 ml,340,2.8,36,2.7,40,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Grasas saturadas altas, Vit A"
+Dulce de Leche / Manjar,Untables,$ 6.00 / kg,100 g,370,10,10,60,130,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Ca: moderado derivado lácteo
+Empanadas de Viento,Panadería,$ 4.50 / kg,100 g,357,8.72,12.15,53.13,940,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"P: 236mg, Ca: 16mg, Zn: 0.61mg"
+Espárragos,Verduras,$ 5.35 / kg,100 g,20,2.2,0.1,3.8,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,"Vit K, Folato alto"
+Espinaca,Verduras,$ 1.50 / kg,100 g,23,2.9,0.4,3.6,79,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,"Fe: 2.7mg (No hemo), Folatos altos"
+Fideo Tallarín (Sumesa),Alacena - Pastas,$ 2.87 / kg,100 g,364.83,13.04,1.51,74.77,5,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Ca: 18mg, K: 162mg, P: 150mg"
+Fréjol Bola Roja,Alacena - Granos,$ 1.04 / kg,100 g,337,22.5,1.1,61,12,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Fe: 5.0mg, K: 1393mg, Ca: 132mg"
+Fréjol Canario,Alacena - Granos,$ 2.51 / kg,100 g,347,21.4,1.2,62,15,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Fe: 5.1mg, K: 1406mg, Ca: 113mg"
+Fresas,Frutas,$ 3.00 / kg,100 g,32,0.7,0.3,7.7,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Vit C altísima, Manganeso"
+Frutos Secos (Nueces/Almendras),Snacks,$ 15.00 / kg,100 g,600,15,60,20,5,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Mg: 270mg, Ácidos grasos saludables"
+Galletas Club Social,Snacks / Galletas,$ 5.00 / kg,100 g,458,7,18,65,584,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Grasas procesadas, Fibra baja"
+Garbanzo,Alacena - Granos,$ 2.80 / kg,100 g,364,19,6,61,24,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Fe: 6.2mg, K: 875mg, Mg: 115mg"
+Granola (Tradicional),Cereales Desayuno,$ 7.50 / kg,100 g,471,10,20,64,50,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Fibra alta, Mg"
+Habas (Secas),Alacena - Granos,$ 0.59 / kg,100 g,341,26.1,1.5,58,13,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Fe: 6.7mg, K: 1062mg, P: 421mg"
+Harina de Maíz,Alacena - Harinas,$ 1.20 / kg,100 g,362,8.1,3.6,76.8,5,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Vit A, Fibra"
+Harina de Trigo (Al granel),Alacena - Harinas,$ 1.01 / kg,100 g,364,10,1,76,2,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Fe: enriquecido (est. 4mg), Ca: 15mg"
+Hojuelas de Maíz (Cornflakes),Cereales Desayuno,$ 6.00 / kg,100 g,357,8,0.4,84,700,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,"Enriquecido Vit B, Fe sintético"
+Huevos Medianos,Alimentos Frescos,$ 3.00 / kg,100 g,155,13,11,1.1,140,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,"Fe: 1.2mg, Vit A, Colina sistémica"
+Leche de Soya,Lácteos Vegetales,$ 2.50 / L,100 ml,54,3.3,1.8,6,50,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,"Ca: 120mg (Añadido), Vit B12"
+Leche Entera (La Lechera),Lácteos,$ 1.79 / L,100 ml,61,3.2,3.3,4.7,45,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Ca: 120mg (Biodisponible), Vit D"
+Lechuga Iceberg,Verduras,$ 0.25 / kg,100 g,14,0.9,0.1,3,10,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Matriz altamente acuosa, K: 141mg"
+Lenteja Seca,Alacena - Granos,$ 1.61 / kg,100 g,352,24.6,1,63,2,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,"Fe: 6.5mg, K: 677mg, Ácido Fólico alto"
+Limón Sutil (Manaba),Frutas,$ 0.33 / kg,100 g,30,0.7,0.2,10.5,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Vit C: 29mg (Ácido ascórbico)
+Maicena (Royal),Alacena - Coladas,$ 5.22 / kg,100 g,381,0.3,0.1,91,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Micronutrientes residuales bajos
+Mantequilla (Con sal),Grasas,$ 6.50 / kg,100 g,717,0.8,81,0.1,600,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Vit A, Grasas Saturadas altas"
+Manzanas,Frutas,$ 2.50 / kg,100 g,52,0.2,0.1,14,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,Fibra soluble (Pectina)
+Maracuyá Amarilla,Frutas,$ 1.20 / kg,100 g,70,2.2,3.52,14,28,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Vit C sistémica alta, K: 284mg"
+Margarina (Bonella),Grasas,$ 5.32 / kg,100 g,717,0.2,81,0.4,800,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Vit A: añadida sintéticamente
+Melloco,Tubérculos,$ 0.66 / kg,100 g,62,1.5,0.1,14,10,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"K: 250mg, Vit C: 15mg"
+Melón,Frutas,$ 0.80 / kg,100 g,34,0.8,0.2,8,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Vit A (Betacaroteno asimilable)
+Menestra Enlatada,Conservas,$ 4.00 / kg,100 g,100,6,0.5,18,400,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Fibra 5g, Fe: 2.1mg"
+Mermelada de Fresa,Untables,$ 4.50 / kg,100 g,278,0.5,0,68,12,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,"Azúcares añadidos altos, Pectina"
+Mora de Castilla,Frutas,$ 1.50 / kg,100 g,55,1.3,0.6,12,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Vit C reactiva, K: 208mg"
+Mostaza,Condimentos,$ 3.00 / kg,100 g,60,4,3,5,1100,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,"Glucosinolatos, Alto perfil de sodio"
+Multicereales (Mezcla),Alacena - Cereales,$ 4.50 / kg,100 g,360,12,3,70,200,0,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"K, Mg, Alta Fibra insoluble"
+Naranjilla Común,Frutas,$ 1.50 / kg,100 g,35,0.8,1.97,6,2,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,K: 448mg (Alto impacto celular)
+Nuez Moscada,Condimentos,$ 20.00 / kg,100 g,525,5.8,36.3,49.3,16,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Ca: 184mg, Mg: 183mg"
+Pan Blanco (Molde),Panadería,$ 3.00 / kg,100 g,266,8.8,3.3,50,450,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Ca, Fe añadidos artificialmente"
+Pan de Yemas (Horneado),Panadería,$ 4.20 / kg,100 g,305,9.2,4,58,2600,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Ca: 9mg, K: 152mg"
+Pan Integral (Molde),Panadería,$ 3.50 / kg,100 g,247,10,4,41,400,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,"Fibra dietética: 7g, Complejo B"
+Papa Chola,Tubérculos,$ 0.42 / kg,100 g,77,2,0.1,17,6,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"K: 421mg muscular, Vit C"
+Papaya,Frutas,$ 1.00 / kg,100 g,43,0.4,0.2,11,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,"Vit C: 60mg, Vit A, Papaína"
+Patacón (Verde frito),Tradicionales,$ 3.00 / kg,100 g,263,4.16,56.32,30,530,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"K: 489mg, Mg: 37mg"
+Pepinillo,Verduras,$ 0.21 / kg,100 g,15,0.6,0.1,3.6,2,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"K: 147mg, Mg: 13mg"
+Piña,Frutas,$ 1.00 / kg,100 g,50,0.5,0.1,13,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,"Bromelina (enzima digestiva), Vit C"
+Pitahaya (Amarilla/Roja),Frutas,$ 4.00 / kg,100 g,60,1.2,0,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Prebióticos, Vit C promotora"
+Plátano Maduro (Hervido),Frutas,$ 1.00 / kg,100 g,121,1.2,1.36,31,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"K: 26mg, Mg: 15mg"
+Plátano Verde (Crudo),Frutas,$ 0.80 / kg,100 g,97,1.3,0.3,25,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Almidón resistente, K"
+Pollo en Pie / Crudo,Frescos - Carnes,$ 1.74 / kg,100 g,239,27,14,0,70,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,"Zn: 1.3mg, Fe: 1.0mg, Niacina B3"
+Queso Crema,Lácteos - Untables,$ 8.00 / kg,100 g,342,6,34,4,300,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Grasas saturadas elevadas
+Queso Fresco,Lácteos - Quesos,$ 5.50 / kg,100 g,299,18,24,2,500,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Ca: 500mg, P"
+Queso Mozzarella,Lácteos - Quesos,$ 7.00 / kg,100 g,300,22,22,2.2,500,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Ca: 505mg
+Quinua (Cocida),Alacena - Granos,$ 4.00 / kg,100 g,120.08,4.4,1.92,21.3,7,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Ca: 17mg, Fe: 1.49mg, K: 172mg, Zn: 1.09mg"
+Rábano,Tubérculos,$ 0.80 / kg,100 g,16,0.6,0.1,3.4,39,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,"Vit C, Glucosinolatos"
+Remolacha,Tubérculos,$ 0.66 / kg,100 g,43,1.6,0.1,9.5,78,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,"Folato, Manganeso, Nitratos bioactivos"
+Rúcula,Verduras,$ 4.00 / kg,100 g,25,2.6,0.7,3.7,27,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,"Nitratos reductores de presión, Vit K"
+Sal de Mesa (Crisal),Condimentos,$ 0.75 / kg,100 g,0,0,0,0,38758,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,Yodo añadido por ley MSP
+Salchicha de Pollo/Cerdo,Embutidos,$ 4.50 / kg,100 g,250,12,20,4,1000,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Conservantes artificiales
+Sandía,Frutas,$ 0.60 / kg,100 g,30,0.6,0.2,8,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,"Licopeno protector, Citrulina"
+Sardina (Tinapa Real),Conservas,$ 6.28 / kg,100 g,208,24.6,11.5,0,400,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Ca: 382mg (Alto valor espinal), Fe: 2.9mg"
+Té (Negro/Verde en hojas),Infusiones,$ 25.00 / kg,100 g,1,0,0,0.2,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Polifenoles, Antioxidantes"
+Tocino (Bacon),Frescos - Carnes,$ 12.00 / kg,100 g,541,37,42,1.4,1700,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,"Altas grasas saturadas, Nitritos"
+Tomate Cherry,Verduras,$ 3.00 / kg,100 g,18,0.9,0.2,3.9,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,Vit C superior por volumen de cáscara
+Tomate de Árbol,Frutas,$ 1.20 / kg,100 g,30,1.5,0.5,8,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Vit A, Vit C, Fe: 0.6mg"
+Tomate Riñón,Verduras,$ 0.41 / kg,100 g,18,0.9,0.2,3.9,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Vit C: 14mg, Licopeno bioactivo"
+Uvas,Frutas,$ 4.50 / kg,100 g,69,0.7,0.2,18,2,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Resveratrol, K: 191mg"
+Yogur Natural,Lácteos - Derivados,$ 2.20 / L,100 ml,61,3.5,3.3,4.7,46,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,"Probióticos bacterianos, Ca: 121mg"
+Yuca (Funda),Tubérculos,$ 0.19 / kg,100 g,160,1.4,0.3,38,14,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Carbohidratos complejos fibrosos
+Zanahoria Amarilla,Tubérculos,$ 0.24 / kg,100 g,41,0.9,0.2,9.6,69,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,"Vit A: 835µg, K: 320mg"
