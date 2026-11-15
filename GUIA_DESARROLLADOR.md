@@ -148,7 +148,7 @@ En CMD: `python -m venv venv`, `venv\Scripts\activate.bat`, `pip install -r requ
 
 ```powershell
 python bot_agent.py --diagnostico    # Python, zimpl, scip, MILP de prueba y la API de Gemini
-python -m pytest -q tests            # 54 pruebas (las de solver se omiten si zimpl/scip faltan)
+python -m pytest -q tests            # 56 pruebas (las de solver se omiten si zimpl/scip faltan)
 python bot_agent.py --demo           # perfiles P1-P4 del paper, sin LLM
 python bot_agent.py                  # chat
 ```
@@ -180,7 +180,10 @@ Opciones de `bot_agent.py`:
 | `--dir-corridas D:\corridas` / `--no-conservar` | dónde guardar o si borrar `modelo.zpl`, `modelo.lp`, `sol.txt` |
 
 Cada corrida se guarda en `corridas\AAAAMMDD_HHMMSS_xxxxxx\` con `modelo.zpl`, `modelo.lp`,
-`modelo.tbl` y `sol.txt` (útil para auditar o citar en el paper).
+`modelo.tbl` y `sol.txt` (útil para auditar o citar en el paper). Se conservan las **50 más
+recientes** y las anteriores se borran al crear una nueva; el límite se cambia con la variable
+`NUTRI_MAX_CORRIDAS` (`0` = conservar todas). Solo se borran carpetas con ese formato de nombre.
+Copie fuera de `corridas\` las que quiera guardar para el paper.
 
 ## 6. Experimentos del paper (E1-E4)
 

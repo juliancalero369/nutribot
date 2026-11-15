@@ -11,7 +11,13 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from nutrition_math import PERFILES_REFERENCIA, ConfigModelo, normalizar_parametros  # noqa: E402
-from solver_service import ConfigSolver, optimizar_plan, parsear_solucion, verificar_instalacion  # noqa: E402
+from solver_service import (  # noqa: E402
+    ConfigSolver,
+    limpiar_corridas,
+    optimizar_plan,
+    parsear_solucion,
+    verificar_instalacion,
+)
 
 requiere_solver = pytest.mark.skipif(not (shutil.which("zimpl") and shutil.which("scip")),
                                      reason="zimpl/scip no están en el PATH")
@@ -32,6 +38,24 @@ def test_parsear_solucion_formato_scip():
     assert sol.estado == "optimo" and sol.objetivo == pytest.approx(1.49107133270898)
     assert sol.valores == {"x#8": 100.0, "y#8": 1.0, "d$emin": 12.5}
     assert parsear_solucion("solution status: infeasible\nno solution available\n").estado == "infactible"
+
+
+def test_limpiar_corridas_conserva_las_recientes(tmp_path: Path):
+    nombres = [f"20261115_1000{s:02d}_abcdef" for s in range(6)]
+    for nombre in nombres + ["mis_notas"]:                     # una carpeta ajena: nunca se toca
+        (tmp_path / nombre).mkdir()
+    actual = tmp_path / "20261115_100000_000000"               # mismo segundo que la más antigua
+    actual.mkdir()
+    assert limpiar_corridas(tmp_path, 3, actual=actual) == 4     # quedan la actual y las 2 más recientes
+    assert sorted(p.name for p in tmp_path.iterdir()) == sorted([actual.name, *nombres[-2:], "mis_notas"])
+    assert limpiar_corridas(tmp_path, 0) == 0                  # 0 = sin límite
+
+
+def test_max_corridas_desde_variable_de_entorno(monkeypatch):
+    monkeypatch.setenv("NUTRI_MAX_CORRIDAS", "7")
+    assert ConfigSolver().max_corridas == 7
+    monkeypatch.setenv("NUTRI_MAX_CORRIDAS", "muchas")
+    assert ConfigSolver().max_corridas == 50
 
 
 @requiere_solver

@@ -47,6 +47,16 @@ from nutrition_math import (
 
 _FLAGS_PROCESO: Final[int] = getattr(subprocess, "CREATE_NO_WINDOW", 0) if os.name == "nt" else 0
 _UMBRAL_CERO: Final[float] = 1e-6
+#: Nombre de las carpetas que crea resolver_zpl (solo esas se borran al limpiar).
+_RE_CARPETA_CORRIDA: Final[re.Pattern[str]] = re.compile(r"^\d{8}_\d{6}_[0-9a-f]{6}$")
+
+
+def _max_corridas_defecto() -> int:
+    """NUTRI_MAX_CORRIDAS (0 = sin límite); 50 si no está definida o no es un entero."""
+    try:
+        return max(0, int(os.environ.get("NUTRI_MAX_CORRIDAS", "50")))
+    except ValueError:
+        return 50
 
 
 # ---------------------------------------------------------------------------
@@ -77,6 +87,7 @@ class ConfigSolver:
     dir_corridas: Path = field(
         default_factory=lambda: Path(os.environ.get("NUTRI_DIR_CORRIDAS", str(Path.cwd() / "corridas"))))
     conservar_archivos: bool = True
+    max_corridas: int = field(default_factory=_max_corridas_defecto)   # carpetas conservadas (0 = todas)
 
 
 @dataclass
@@ -246,6 +257,23 @@ def ejecutar_scip(lp: Path, config: ConfigSolver, nombre_sol: str = "sol.txt") -
     return solucion, salida
 
 
+def limpiar_corridas(dir_corridas: Path, conservar: int, actual: Path | None = None) -> int:
+    """Borra las carpetas de corrida más antiguas y deja las ``conservar`` más recientes.
+
+    Solo toca carpetas con el nombre que genera resolver_zpl (``AAAAMMDD_HHMMSS_xxxxxx``), que
+    ordenado alfabéticamente es cronológico. ``actual`` (la recién creada) nunca se borra, aunque
+    comparta segundo con otra. Devuelve cuántas borró; ``conservar`` = 0 no borra nada.
+    """
+    if conservar <= 0 or not Path(dir_corridas).is_dir():
+        return 0
+    carpetas = sorted(p for p in Path(dir_corridas).iterdir()
+                      if p.is_dir() and _RE_CARPETA_CORRIDA.match(p.name) and p != actual)
+    antiguas = carpetas[:len(carpetas) - (conservar - 1 if actual is not None else conservar)]
+    for carpeta in antiguas:
+        shutil.rmtree(carpeta, ignore_errors=True)
+    return len(antiguas)
+
+
 def resolver_zpl(texto_zpl: str, config: ConfigSolver | None = None, nombre: str = "modelo") -> ResultadoSolver:
     """Escribe el .zpl en una carpeta de corrida, ejecuta ZIMPL y SCIP y devuelve la solución."""
     config = config or ConfigSolver()
@@ -254,6 +282,7 @@ def resolver_zpl(texto_zpl: str, config: ConfigSolver | None = None, nombre: str
         marca = datetime.now().strftime("%Y%m%d_%H%M%S")
         carpeta = Path(config.dir_corridas) / f"{marca}_{uuid.uuid4().hex[:6]}"
         carpeta.mkdir(parents=True, exist_ok=True)
+        limpiar_corridas(Path(config.dir_corridas), config.max_corridas, actual=carpeta)
     else:
         carpeta = Path(tempfile.mkdtemp(prefix="nutri_"))
     try:
