@@ -12,3 +12,4 @@ resultados/
 __pycache__/
 *.pyc
 .pytest_cache/
+servidor_web.log
