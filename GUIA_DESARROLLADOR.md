@@ -24,8 +24,9 @@ resuelve el MILP de mínimo costo con salvaguardas OMS/FAO.
 | `nutrition_math.py` | θ y su validación, Mifflin-St Jeor, cotas OMS/FAO, patologías, exclusiones, generador ZIMPL, `analizar_dieta()` |
 | `solver_service.py` | `subprocess.run` de zimpl/scip, timeouts, errores, parseo de `sol.txt`, diagnóstico de infactibilidad |
 | `bot_agent.py` | herramienta `optimizar_dieta` (JSON Schema), memoria, bucle CLI, reportes, `--demo`, `--diagnostico` |
+| `servidor_web.py` + `web\` | interfaz web con contraseña (biblioteca estándar), una conversación por navegador, túnel de Cloudflare (sección 5.1) |
 | `experimentos.py` | E1-E4 del paper → CSV en `resultados\` |
-| `tests\` | 30 pruebas `pytest` (unidades, integración con SCIP real y conversación contra una API de Claude simulada) |
+| `tests\` | 64 pruebas `pytest` (unidades, integración con SCIP real, conversaciones contra APIs simuladas y servidor web) |
 
 ---
 
@@ -148,7 +149,7 @@ En CMD: `python -m venv venv`, `venv\Scripts\activate.bat`, `pip install -r requ
 
 ```powershell
 python bot_agent.py --diagnostico    # Python, zimpl, scip, MILP de prueba y la API de Gemini
-python -m pytest -q tests            # 56 pruebas (las de solver se omiten si zimpl/scip faltan)
+python -m pytest -q tests            # 64 pruebas (las de solver se omiten si zimpl/scip faltan)
 python bot_agent.py --demo           # perfiles P1-P4 del paper, sin LLM
 python bot_agent.py                  # chat
 ```
@@ -184,6 +185,63 @@ Cada corrida se guarda en `corridas\AAAAMMDD_HHMMSS_xxxxxx\` con `modelo.zpl`, `
 recientes** y las anteriores se borran al crear una nueva; el límite se cambia con la variable
 `NUTRI_MAX_CORRIDAS` (`0` = conservar todas). Solo se borran carpetas con ese formato de nombre.
 Copie fuera de `corridas\` las que quiera guardar para el paper.
+
+### 5.1 Usar Miku desde otros dispositivos (página web)
+
+`servidor_web.py` sirve el mismo chat en una página (carpeta `web\`) que se abre desde el navegador
+del celular o de otra computadora. Todo sigue corriendo en esta PC (LLM por la API, ZIMPL y SCIP
+locales), así que la PC debe estar encendida y con el servidor abierto. Solo usa la biblioteca
+estándar de Python.
+
+**Una sola vez:**
+
+```powershell
+# Contraseña de la página (se guarda en las variables del usuario, nunca en el código ni en git)
+[Environment]::SetEnvironmentVariable('NUTRI_CLAVE_WEB', 'su contraseña', 'User')
+# Túnel de Cloudflare para publicar la página en internet (no requiere cuenta)
+winget install --id Cloudflare.cloudflared
+```
+
+Abra una terminal nueva después de ambos pasos. Se usa `SetEnvironmentVariable` y no `setx`
+porque `setx` puede estropear caracteres como la `ñ`.
+
+**Cada vez:**
+
+```powershell
+python servidor_web.py --tunel        # muestra la dirección pública https://….trycloudflare.com
+python servidor_web.py                # solo esta PC: http://127.0.0.1:8000
+python servidor_web.py --host 0.0.0.0 # misma red Wi-Fi: http://<IP de la PC>:8000 (permita Python en el firewall)
+python servidor_web.py --tunel --motor claude-code   # con la suscripción de Claude en lugar de Gemini
+```
+
+La dirección del túnel rápido **cambia cada vez que se inicia**; envíela de nuevo a quien la use.
+Para una dirección fija hace falta un túnel con nombre en una cuenta de Cloudflare y un dominio
+propio. Opciones: `--puerto` (8000), `--motor`, `--modelo`, `--esfuerzo`, `--max-sesiones` (10
+conversaciones abiertas a la vez). `NUTRI_CLOUDFLARED` indica la ruta de `cloudflared.exe` si no se
+encuentra.
+
+Cómo funciona y qué protege:
+
+- **Contraseña** (`NUTRI_CLAVE_WEB`): sin ella el servidor no arranca. Se compara en tiempo
+  constante y normalizada (NFC). Tras 5 errores desde una misma dirección esta se bloquea
+  15 minutos, y con 30 errores en total se bloquea a todos. Detrás del túnel, la dirección real
+  del visitante viene en la cabecera `CF-Connecting-IP`, que solo se acepta si la conexión llega
+  desde `127.0.0.1`.
+- **Sesiones**: al entrar se crea un agente propio para ese navegador, con una cookie `HttpOnly`,
+  `SameSite=Strict` y `Secure` (por https). Caduca tras 2 h sin uso. Solo se procesa un mensaje a
+  la vez por sesión y como máximo `MAX_MENSAJE` = 2000 caracteres.
+- **Cifras**: `plan_web()` arma las tablas a partir del `ResultadoPlan` (las mismas cifras de
+  `formatear_reporte`). El LLM sigue sin producir números y el control de anclaje es el mismo
+  de la consola. *Descargar plan* entrega el reporte de texto sin la ruta local del `.zpl`.
+- **Página**: se sirven solo `index.html`, `miku.js` y `miku.css`, con CSP `default-src 'self'`.
+  El texto del LLM y del usuario se inserta con `textContent`, nunca como HTML.
+- El servidor escucha solo en `127.0.0.1` salvo con `--host`. El túnel sale desde la PC, así que no
+  hay que abrir puertos del router.
+
+> **Privacidad:** por la página pasan datos de salud de quien la use. Con Gemini gratuito,
+> Google puede usar esos datos; avíselo a los usuarios o use `--motor claude-code`. Comparta la
+> dirección y la contraseña solo con quien deba usarla, y cambie la contraseña si se filtra:
+> vuelva a ejecutar `SetEnvironmentVariable` y reinicie el servidor.
 
 ## 6. Experimentos del paper (E1-E4)
 
@@ -277,3 +335,9 @@ de porciones); la línea base de E1 apaga todos los bloques salvo la energía.
 | `SCIP superó el tiempo máximo` | Aumente `ConfigSolver.limite_tiempo_scip_s` (el MILP normal tarda < 1 s) |
 | "No existe una dieta que cumpla..." | Exclusiones demasiado restrictivas o K muy pequeño; el reporte indica qué restricción falla |
 | Rutas con espacios o tildes (`C:\Users\José Pérez`) | Soportadas: cada programa corre con `cwd` en la carpeta de la corrida y nombres relativos |
+| `[Web] No hay contraseña configurada (NUTRI_CLAVE_WEB)` | Defínala con `SetEnvironmentVariable` (sección 5.1) y abra una terminal nueva |
+| `[Túnel] No se encontró 'cloudflared'` | `winget install --id Cloudflare.cloudflared` y abra una terminal nueva, o defina `NUTRI_CLOUDFLARED` |
+| La dirección `trycloudflare.com` dejó de abrir | El servidor se cerró o se reinició (la dirección cambia en cada inicio): vuelva a ejecutar `python servidor_web.py --tunel` |
+| "Demasiados intentos fallidos" en la página | 5 contraseñas erróneas: espere 15 minutos (o reinicie el servidor) |
+| "Hay demasiadas conversaciones abiertas" | Se alcanzó `--max-sesiones`; las sesiones caducan tras 2 h sin uso o al pulsar *Salir* |
+| `No se pudo abrir el puerto 8000` | Otro programa lo usa: `--puerto 8080` |

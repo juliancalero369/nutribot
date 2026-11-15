@@ -48,6 +48,23 @@ diario económico y saludable con alimentos y precios de Ecuador. Para empezar, 
 peso en kg y tu altura en cm?
 ```
 
+### 1.1 Desde el celular u otra computadora
+
+Miku también se usa desde el navegador. Quien administra la PC inicia el servidor con
+`python servidor_web.py --tunel` y te comparte la dirección que aparece (por ejemplo
+`https://palabras-al-azar.trycloudflare.com`) y la contraseña.
+
+1. Abre la dirección en el navegador (Chrome, Safari, Edge…).
+2. Escribe la contraseña y pulsa **Entrar**.
+3. Conversa igual que en la consola. El plan aparece como tabla, con el costo total y las
+   salvaguardas (✓ OK / ✗ No cumple).
+4. **Descargar plan** guarda el reporte en un archivo de texto. **Nueva conversación** empieza de
+   cero y **Salir** cierra tu sesión.
+
+La conversación es solo tuya: cada navegador tiene la suya y se borra tras 2 horas sin uso. La
+página solo funciona mientras la PC que la sirve esté encendida, y la dirección cambia cada vez
+que se reinicia el servidor.
+
 ## 2. Qué datos te pedirá
 
 | Dato | Ejemplo de respuesta | Para qué sirve |

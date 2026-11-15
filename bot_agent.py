@@ -888,6 +888,60 @@ AYUDA_CHAT: Final[str] = ("Comandos: 'salir' termina · 'reiniciar' nueva conver
                           "          'guardar' exporta el último plan (TXT y JSON) · 'ayuda' muestra esta ayuda")
 
 
+class ErrorCredenciales(RuntimeError):
+    """Falta la clave del motor elegido (GEMINI_API_KEY o ANTHROPIC_API_KEY)."""
+
+
+def crear_agente(motor: str, modelo: str | None, config_modelo: ConfigModelo, config_solver: ConfigSolver,
+                 esfuerzo: str = ESFUERZO_DEFECTO, resumen_llm: bool = True,
+                 mostrar: Callable[[str], None] = print) -> AgenteNutricional:
+    """Agente del motor indicado (gemini | claude-code | api).
+
+    Lanza ErrorCredenciales si falta la clave y ErrorClaudeCode si no se encuentra 'claude'.
+    """
+    if motor == "gemini":
+        if not os.environ.get("GEMINI_API_KEY"):
+            raise ErrorCredenciales(f"[API de Gemini] No hay clave configurada (GEMINI_API_KEY).\n{AYUDA_CLAVE_GEMINI}")
+        return AgenteGemini(modelo or MODELO_GEMINI, config_modelo, config_solver, esfuerzo=esfuerzo,
+                            resumen_llm=resumen_llm, mostrar=mostrar)
+    if motor == "claude-code":
+        return AgenteClaudeCode(modelo, config_modelo, config_solver, esfuerzo=esfuerzo, resumen_llm=resumen_llm,
+                                mostrar=mostrar)
+    cliente = anthropic.Anthropic()
+    if not tiene_credenciales(cliente):
+        raise ErrorCredenciales(f"[API de Claude] No hay clave configurada (ANTHROPIC_API_KEY).\n{AYUDA_CLAVE}")
+    return AgenteNutricional(modelo or MODELO_DEFECTO, config_modelo, config_solver, esfuerzo=esfuerzo,
+                             resumen_llm=resumen_llm, mostrar=mostrar, cliente=cliente)
+
+
+def turno_seguro(agente: AgenteNutricional, texto: str) -> tuple[str, bool]:
+    """Ejecuta un turno y devuelve (texto, ok). Ante un error de la API se deshace el turno del
+    historial y el texto explica el problema al usuario."""
+    n_previos = len(agente.mensajes)
+    try:
+        return agente.responder(texto), True
+    except ErrorClaudeCode as exc:         # AgenteClaudeCode ya deshizo el turno
+        return f"[Claude Code] {exc}", False
+    except anthropic.AuthenticationError:
+        error = "[API de Claude] La clave ANTHROPIC_API_KEY no es válida. Revise con --diagnostico."
+    except anthropic.RateLimitError:
+        error = "[API de Claude] Límite de uso alcanzado: espere un momento y vuelva a intentar."
+    except anthropic.APIStatusError as exc:
+        error = f"[API de Claude] Error {exc.status_code}: {exc.message}"
+    except anthropic.APIConnectionError:
+        error = "[API de Claude] Sin conexión: revise su internet y vuelva a intentar."
+    except openai.RateLimitError:
+        error = "[API de Gemini] Límite gratuito alcanzado (por minuto o por día): espere y vuelva a intentar."
+    except openai.APIStatusError as exc:     # clave inválida llega como 400/401/403
+        error = f"[API de Gemini] Error {exc.status_code}: {exc.message}. Revise con --diagnostico."
+    except openai.APIConnectionError:
+        error = "[API de Gemini] Sin conexión: revise su internet y vuelva a intentar."
+    except Exception as exc:
+        error = f"[Error] {type(exc).__name__}: {exc}"
+    del agente.mensajes[n_previos:]
+    return error, False
+
+
 def modo_chat(agente: AgenteNutricional) -> int:
     print(_linea("="))
     print(f" Miku · Asistente nutricional de Mikuy (MILP, OMS/FAO) · modelo: {agente.modelo}")
@@ -921,46 +975,9 @@ def modo_chat(agente: AgenteNutricional) -> int:
             print(f"Plan guardado en: {ruta}" if ruta else "Aún no hay un plan para guardar.")
             continue
         print("  (pensando...)", end="\r", flush=True)
-        n_previos = len(agente.mensajes)
-        try:
-            respuesta = agente.responder(texto)
-        except ErrorClaudeCode as exc:
-            print(f"\n[Claude Code] {exc}")
-            continue
-        except anthropic.AuthenticationError:
-            del agente.mensajes[n_previos:]
-            print("\n[API de Claude] La clave ANTHROPIC_API_KEY no es válida. Revise con --diagnostico.")
-            continue
-        except anthropic.RateLimitError:
-            del agente.mensajes[n_previos:]
-            print("\n[API de Claude] Límite de uso alcanzado: espere un momento y vuelva a intentar.")
-            continue
-        except anthropic.APIStatusError as exc:
-            del agente.mensajes[n_previos:]
-            print(f"\n[API de Claude] Error {exc.status_code}: {exc.message}")
-            continue
-        except anthropic.APIConnectionError:
-            del agente.mensajes[n_previos:]
-            print("\n[API de Claude] Sin conexión: revise su internet y vuelva a intentar.")
-            continue
-        except openai.RateLimitError:
-            del agente.mensajes[n_previos:]
-            print("\n[API de Gemini] Límite gratuito alcanzado (por minuto o por día): espere y vuelva a intentar.")
-            continue
-        except openai.APIStatusError as exc:     # clave inválida llega como 400/401/403
-            del agente.mensajes[n_previos:]
-            print(f"\n[API de Gemini] Error {exc.status_code}: {exc.message}. Revise con --diagnostico.")
-            continue
-        except openai.APIConnectionError:
-            del agente.mensajes[n_previos:]
-            print("\n[API de Gemini] Sin conexión: revise su internet y vuelva a intentar.")
-            continue
-        except Exception as exc:
-            del agente.mensajes[n_previos:]
-            print(f"\n[Error] {type(exc).__name__}: {exc}")
-            continue
+        respuesta, ok = turno_seguro(agente, texto)
         print(" " * 20, end="\r")
-        print(f"Asistente: {respuesta}")
+        print(f"Asistente: {respuesta}" if ok else f"\n{respuesta}")
 
 
 def main(argv: Sequence[str] | None = None) -> int:
@@ -1004,26 +1021,15 @@ def main(argv: Sequence[str] | None = None) -> int:
     for programa, info in verificar_instalacion(config_solver).items():
         if not info["ok"]:
             print(f"[Aviso] {programa} no disponible: {info.get('error')}")
-    if args.motor == "gemini":
-        if not os.environ.get("GEMINI_API_KEY"):
-            print(f"[API de Gemini] No hay clave configurada (GEMINI_API_KEY).\n{AYUDA_CLAVE_GEMINI}")
-            return 1
-        return modo_chat(AgenteGemini(args.modelo or MODELO_GEMINI, config_modelo, config_solver,
-                                      esfuerzo=args.esfuerzo, resumen_llm=not args.sin_resumen))
-    if args.motor == "claude-code":
-        try:
-            agente: AgenteNutricional = AgenteClaudeCode(args.modelo, config_modelo, config_solver,
-                                                         esfuerzo=args.esfuerzo, resumen_llm=not args.sin_resumen)
-        except ErrorClaudeCode as exc:
-            print(f"[Claude Code] {exc}")
-            return 1
-        return modo_chat(agente)
-    cliente = anthropic.Anthropic()
-    if not tiene_credenciales(cliente):
-        print(f"[API de Claude] No hay clave configurada (ANTHROPIC_API_KEY).\n{AYUDA_CLAVE}")
+    try:
+        agente = crear_agente(args.motor, args.modelo, config_modelo, config_solver, esfuerzo=args.esfuerzo,
+                              resumen_llm=not args.sin_resumen)
+    except ErrorCredenciales as exc:
+        print(exc)
         return 1
-    agente = AgenteNutricional(args.modelo or MODELO_DEFECTO, config_modelo, config_solver, esfuerzo=args.esfuerzo,
-                               resumen_llm=not args.sin_resumen, cliente=cliente)
+    except ErrorClaudeCode as exc:
+        print(f"[Claude Code] {exc}")
+        return 1
     return modo_chat(agente)
 
 
