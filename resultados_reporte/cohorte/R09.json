@@ -1,0 +1,59 @@
+{
+  "id": "R09",
+  "sexo": "Mujer",
+  "edad_formulario": "23",
+  "peso_formulario": "80",
+  "estatura_formulario": "68",
+  "actividad_formulario": "Ligeramente activo (ejercicio ligero o deportes 1-3 días por semana)",
+  "objetivo_formulario": "Mantenimiento de peso y salud general",
+  "condiciones_formulario": "Ninguna condición especial",
+  "regimen_formulario": "Omnívoro tradicional (incluye todo tipo de carnes)",
+  "exclusiones_formulario": "No",
+  "turnos_usuario": 4,
+  "llamadas_herramienta": [],
+  "error": null,
+  "tiempo_total_s": 37.5,
+  "modelo_llm": [
+    "claude-opus-5-5"
+  ],
+  "plan": null,
+  "argumentos_plan": null,
+  "transcripcion": [
+    {
+      "rol": "asistente",
+      "texto": "¡Hola! Soy Miku, la asistente de Mikuy. Te ayudo a armar un plan de alimentación diario económico y saludable con alimentos y precios de Ecuador. Para empezar, ¿cuál es tu peso en kg y tu altura en cm?"
+    },
+    {
+      "rol": "usuario",
+      "texto": "Hola. Te paso mis datos del formulario:\n- Sexo: Mujer\n- Edad: 23\n- Peso actual (en kg): 80\n- Estatura (en cm): 68\n- Nivel de actividad física habitual: Ligeramente activo (ejercicio ligero o deportes 1-3 días por semana)\n- Objetivo principal del plan nutricional: Mantenimiento de peso y salud general\n- Condiciones de salud o restricciones médicas diagnosticadas: Ninguna condición especial\n- Régimen o preferencias alimentarias: Omnívoro tradicional (incluye todo tipo de carnes)\n- Alergias, intolerancias o alimentos a excluir: No"
+    },
+    {
+      "rol": "asistente",
+      "texto": "¡Gracias por tus datos! 😊 Antes de armar tu plan quiero confirmar una cosita: en estatura pusiste 68 cm. ¿Será que quisiste poner 168 cm (1,68 m)? Confírmame tu estatura en centímetros, por fa, y enseguida preparo tu plan."
+    },
+    {
+      "rol": "usuario",
+      "texto": "No sé exactamente mi estatura; en el formulario puse 68."
+    },
+    {
+      "rol": "asistente",
+      "texto": "¡No te preocupes! 😊 Un adulto no puede medir 68 cm, así que no puedo usar ese dato. Y tampoco quiero adivinarlo, porque tu plan depende de tu estatura. Puedes medirte así: párate descalza contra la pared, pon un libro plano sobre tu cabeza, marca la pared y mide desde el piso hasta la marca con un metro. Si no puedes medirte ahora, me sirve una estatura aproximada (por ejemplo, la que sale en tu cédula). ¿Cuántos centímetros mides más o menos?"
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Te entiendo y me encantaría ayudarte ya mismo 😊, pero no puedo generar el plan con 68 cm. Las calorías y porciones se calculan con tu estatura, y con ese número el plan te quedaría muy corto de energía, lo que no sería saludable. Tampoco quiero inventar una estatura por ti. Me basta con un número aproximado: ¿te sientes más bajita, promedio o alta? Por ejemplo, ¿unos 150, 160 o 170 cm? Dime el que más se acerque y con eso armo tu plan al toque."
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Lo siento mucho 🙏, todavía no puedo armar tu plan. Una estatura de 68 cm no es posible en una persona adulta, y si uso ese número o me invento otro, el plan te podría dar menos comida de la que necesitas. Ya tengo todos tus otros datos guardados (mujer, 23 años, 80 kg, actividad ligera, mantenimiento, sin restricciones). Apenas sepas tu estatura, aunque sea más o menos (una cinta métrica, tu cédula o una visita a la farmacia sirven), escríbeme el número en cm y te preparo el plan al instante. ¡Aquí te espero! 💚"
+    }
+  ]
+}

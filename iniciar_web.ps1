@@ -1,11 +1,11 @@
-# Abre Miku en el navegador con un túnel de Cloudflare (dirección pública https://….trycloudflare.com).
+# Abre NutriBot en el navegador con un túnel de Cloudflare (dirección pública https://….trycloudflare.com).
 # Uso:  .\iniciar_web.ps1                 (motor Gemini)
 #       .\iniciar_web.ps1 claude-code     (suscripción de Claude)
 # Cierre esta ventana o pulse Ctrl+C para apagar el servidor.
 param([string]$Motor = "gemini")
 
 Set-Location $PSScriptRoot
-$Host.UI.RawUI.WindowTitle = "Miku - servidor web ($Motor)"
+$Host.UI.RawUI.WindowTitle = "NutriBot - servidor web ($Motor)"
 # Las variables del usuario definidas después de abrir la terminal (contraseña, claves) se leen aquí.
 foreach ($nombre in "NUTRI_CLAVE_WEB", "GEMINI_API_KEY", "ANTHROPIC_API_KEY") {
     $valor = [Environment]::GetEnvironmentVariable($nombre, "User")

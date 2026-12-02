@@ -1,15 +1,7 @@
-# Entorno virtual de Python
 venv/
-
-# Archivos generados por cada corrida (.zpl, .lp, sol.txt) y planes exportados con 'guardar'
-corridas/
-planes/
-
-# Salidas de experimentos.py (la corrida de referencia está en resultados_referencia/)
-resultados/
-
-# Caché de Python y pytest
+venv_old_py312/
 __pycache__/
-*.pyc
 .pytest_cache/
-servidor_web.log
+corridas/
+*.log
+Final report/

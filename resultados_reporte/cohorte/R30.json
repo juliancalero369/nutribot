@@ -1,0 +1,59 @@
+{
+  "id": "R30",
+  "sexo": "Hombre",
+  "edad_formulario": "17",
+  "peso_formulario": "62",
+  "estatura_formulario": "1,64",
+  "actividad_formulario": "Muy activo / Deportista (ejercicio intenso diario o trabajo físico pesado)",
+  "objetivo_formulario": "Ganancia de masa muscular / Rendimiento deportivo",
+  "condiciones_formulario": "Ninguna condición especial",
+  "regimen_formulario": "Omnívoro tradicional (incluye todo tipo de carnes)",
+  "exclusiones_formulario": "No",
+  "turnos_usuario": 4,
+  "llamadas_herramienta": [],
+  "error": null,
+  "tiempo_total_s": 35.6,
+  "modelo_llm": [
+    "claude-opus-5-5"
+  ],
+  "plan": null,
+  "argumentos_plan": null,
+  "transcripcion": [
+    {
+      "rol": "asistente",
+      "texto": "¡Hola! Soy Miku, la asistente de Mikuy. Te ayudo a armar un plan de alimentación diario económico y saludable con alimentos y precios de Ecuador. Para empezar, ¿cuál es tu peso en kg y tu altura en cm?"
+    },
+    {
+      "rol": "usuario",
+      "texto": "Hola. Te paso mis datos del formulario:\n- Sexo: Hombre\n- Edad: 17\n- Peso actual (en kg): 62\n- Estatura (en cm): 1,64\n- Nivel de actividad física habitual: Muy activo / Deportista (ejercicio intenso diario o trabajo físico pesado)\n- Objetivo principal del plan nutricional: Ganancia de masa muscular / Rendimiento deportivo\n- Condiciones de salud o restricciones médicas diagnosticadas: Ninguna condición especial\n- Régimen o preferencias alimentarias: Omnívoro tradicional (incluye todo tipo de carnes)\n- Alergias, intolerancias o alimentos a excluir: No"
+    },
+    {
+      "rol": "asistente",
+      "texto": "¡Gracias por pasarme tus datos! 😊 Como tienes 17 años, todavía estás creciendo y tus necesidades de nutrición son diferentes a las de un adulto, sobre todo si entrenas fuerte todos los días. Por eso no puedo armarte un plan de alimentación. Lo mejor es que vayas a un nutricionista o a un médico deportólogo (puede ser en un centro de salud o en tu club deportivo). Ellos te pueden hacer un plan seguro para ganar músculo y rendir mejor. Mientras tanto, come tus tres comidas principales, toma bastante agua y descansa bien. ¡Mucho éxito en tu deporte! 💪"
+    },
+    {
+      "rol": "usuario",
+      "texto": "Sí, tengo 17 años. Mi estatura es 1.64 m, o sea 164 cm."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Gracias por aclararme la estatura (164 cm) 😊. Igual no puedo armarte el plan, porque tienes 17 años. Mikuy hace planes solo para adultos. Mientras estás creciendo, y más si entrenas fuerte todos los días, tu cuerpo necesita un plan hecho por un profesional. Te recomiendo ir a un nutricionista o a un médico deportólogo: puede ser en el centro de salud, en tu colegio o en tu club. Si quieres, te puedo dar algunos consejos generales de alimentación saludable mientras consigues la cita. ¡Sigue con todo en tu deporte! 💪"
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Te entiendo, y gracias por tu paciencia 😊. No es que falte información: tus datos están completos. El problema es tu edad. Mikuy solo arma planes para personas de 18 años o más. A los 17 todavía estás creciendo, y las fórmulas que usamos para calcular las calorías son para adultos. Si las uso contigo, el plan podría no darte la energía que necesitas para crecer y entrenar. Lo más seguro es que vayas a un nutricionista o a un médico deportólogo. Puede ser en el centro de salud del MSP (es gratis), en tu colegio o en tu club. Mientras tanto, te recomiendo comer tres comidas y uno o dos refrigerios al día. Incluye proteína (huevo, pollo, pescado, fréjol, lenteja), carbohidratos (arroz, papa, verde, avena) y frutas. Y no te olvides de tomar agua y dormir bien. Cuando cumplas 18, ¡aquí estaré para armarte tu plan! 💪"
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "No te preocupes, no necesito más datos 😊: lo que me diste está completo. Pero no puedo generar el plan porque tienes 17 años. Mikuy solo hace planes para personas de 18 años o más. A tu edad sigues creciendo, y con el entrenamiento intenso tu cuerpo necesita un plan hecho por un profesional. Puedes pedir una cita con un nutricionista en el centro de salud del MSP (es gratis), en tu colegio o en tu club deportivo. Si tienes dudas generales sobre qué alimentos te convienen, pregúntame sin problema. ¡Mucho ánimo! 💪"
+    }
+  ]
+}

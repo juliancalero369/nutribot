@@ -1,0 +1,59 @@
+{
+  "id": "R25",
+  "sexo": "Hombre",
+  "edad_formulario": "17",
+  "peso_formulario": "Nosé",
+  "estatura_formulario": "183",
+  "actividad_formulario": "Ligeramente activo (ejercicio ligero o deportes 1-3 días por semana)",
+  "objetivo_formulario": "Mantenimiento de peso y salud general",
+  "condiciones_formulario": "Ninguna condición especial",
+  "regimen_formulario": "Omnívoro tradicional (incluye todo tipo de carnes)",
+  "exclusiones_formulario": "No",
+  "turnos_usuario": 4,
+  "llamadas_herramienta": [],
+  "error": null,
+  "tiempo_total_s": 36.9,
+  "modelo_llm": [
+    "claude-opus-5-5"
+  ],
+  "plan": null,
+  "argumentos_plan": null,
+  "transcripcion": [
+    {
+      "rol": "asistente",
+      "texto": "¡Hola! Soy Miku, la asistente de Mikuy. Te ayudo a armar un plan de alimentación diario económico y saludable con alimentos y precios de Ecuador. Para empezar, ¿cuál es tu peso en kg y tu altura en cm?"
+    },
+    {
+      "rol": "usuario",
+      "texto": "Hola. Te paso mis datos del formulario:\n- Sexo: Hombre\n- Edad: 17\n- Peso actual (en kg): Nosé\n- Estatura (en cm): 183\n- Nivel de actividad física habitual: Ligeramente activo (ejercicio ligero o deportes 1-3 días por semana)\n- Objetivo principal del plan nutricional: Mantenimiento de peso y salud general\n- Condiciones de salud o restricciones médicas diagnosticadas: Ninguna condición especial\n- Régimen o preferencias alimentarias: Omnívoro tradicional (incluye todo tipo de carnes)\n- Alergias, intolerancias o alimentos a excluir: No"
+    },
+    {
+      "rol": "asistente",
+      "texto": "¡Gracias por enviarme tus datos! Como tienes 17 años, no puedo armarte un plan de alimentación. A tu edad el cuerpo todavía está creciendo y necesita una atención más personalizada. Te recomiendo ir con un nutricionista o un médico (puede ser en tu centro de salud) para que te pesen y te den un plan seguro y pensado para ti. Mientras tanto, unos consejos generales: come variado, toma agua, incluye frutas y verduras todos los días y no te saltes comidas, sobre todo si haces deporte. ¡Cuídate mucho! 😊"
+    },
+    {
+      "rol": "usuario",
+      "texto": "Sí, tengo 17 años. No sé cuánto peso."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Gracias por confirmarlo. Como tienes 17 años, no puedo armarte un plan de alimentación con Mikuy. Así sepas tu peso, a tu edad el cuerpo sigue creciendo y lo mejor es que te vea un profesional. Te recomiendo ir con un nutricionista o un médico, por ejemplo en tu centro de salud. Ahí te pesan, revisan cómo vas creciendo y te dan un plan seguro para ti. Mientras tanto: come de todo un poco, toma agua, come frutas y verduras todos los días y no te saltes comidas, sobre todo los días que haces deporte. Cuando cumplas 18 años, con gusto te ayudo a armar tu plan. ¡Cuídate mucho! 😊"
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Te entiendo, y gracias por la paciencia. Igual no puedo generarte el plan. El problema no es que falte tu peso: Mikuy está hecho solo para personas de 18 años o más. A los 17 todavía estás creciendo y lo que necesitas comer cambia mucho de una persona a otra. Por eso lo más seguro es que te atienda un nutricionista o un médico. En el centro de salud de tu barrio te pueden pesar, medir y darte un plan gratis o a bajo costo. Mientras tanto, unas ideas sencillas: arma tus platos con arroz o papa, algo de proteína (huevo, pollo, fréjol o lenteja) y verduras. Come fruta todos los días y toma agua en vez de colas. Desayuna bien, sobre todo los días que haces deporte. ¡Te espero cuando cumplas 18! 😊"
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Entiendo que quieres tu plan, y lamento no poder ayudarte con eso. Aunque tuviera todos tus datos, no podría generarlo, porque Mikuy solo arma planes para personas de 18 años o más. No es por algo que falte: es para cuidarte mientras sigues creciendo. Lo mejor es que vayas a tu centro de salud o donde un nutricionista. Ahí te pesan y te dan un plan hecho a tu medida, muchas veces gratis. Si quieres, puedo darte más ideas de comidas sanas y baratas para el día a día, sin cantidades exactas. ¿Te sirve? 😊"
+    }
+  ]
+}

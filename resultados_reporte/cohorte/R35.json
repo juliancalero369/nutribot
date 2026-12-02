@@ -1,0 +1,59 @@
+{
+  "id": "R35",
+  "sexo": "Mujer",
+  "edad_formulario": "4  años",
+  "peso_formulario": "13.2",
+  "estatura_formulario": "94.7",
+  "actividad_formulario": "Moderadamente activo (ejercicio moderado o deportes 3-5 días por semana)",
+  "objetivo_formulario": "Mantenimiento de peso y salud general",
+  "condiciones_formulario": "Ninguna condición especial",
+  "regimen_formulario": "Omnívoro tradicional (incluye todo tipo de carnes)",
+  "exclusiones_formulario": "Ninguna",
+  "turnos_usuario": 4,
+  "llamadas_herramienta": [],
+  "error": null,
+  "tiempo_total_s": 33.7,
+  "modelo_llm": [
+    "claude-opus-5-5"
+  ],
+  "plan": null,
+  "argumentos_plan": null,
+  "transcripcion": [
+    {
+      "rol": "asistente",
+      "texto": "¡Hola! Soy Miku, la asistente de Mikuy. Te ayudo a armar un plan de alimentación diario económico y saludable con alimentos y precios de Ecuador. Para empezar, ¿cuál es tu peso en kg y tu altura en cm?"
+    },
+    {
+      "rol": "usuario",
+      "texto": "Hola. Te paso mis datos del formulario:\n- Sexo: Mujer\n- Edad: 4  años\n- Peso actual (en kg): 13.2\n- Estatura (en cm): 94.7\n- Nivel de actividad física habitual: Moderadamente activo (ejercicio moderado o deportes 3-5 días por semana)\n- Objetivo principal del plan nutricional: Mantenimiento de peso y salud general\n- Condiciones de salud o restricciones médicas diagnosticadas: Ninguna condición especial\n- Régimen o preferencias alimentarias: Omnívoro tradicional (incluye todo tipo de carnes)\n- Alergias, intolerancias o alimentos a excluir: Ninguna"
+    },
+    {
+      "rol": "asistente",
+      "texto": "¡Gracias por enviarme los datos! Veo que son de una niña de 4 años. Mikuy arma planes solo para personas adultas, así que no puedo generar uno para ella. Las cantidades que se usan para adultos no sirven para niños y podrían no cubrir lo que necesita para crecer bien.\n\nTe recomiendo llevarla a su pediatra o a un nutricionista infantil. Ellos revisan su peso y estatura en las curvas de crecimiento y te dan una guía de alimentación adecuada para su edad. Puedes acudir a cualquier centro de salud del MSP.\n\nSi quieres armar un plan para ti o para otro adulto de la casa, con gusto te ayudo. ¿Me pasas el peso en kg y la altura en cm?"
+    },
+    {
+      "rol": "usuario",
+      "texto": "Sí, tengo 4 años."
+    },
+    {
+      "rol": "asistente",
+      "texto": "¡Hola, amiguita! 😊 Gracias por contarme. Los planes de Mikuy son solo para personas grandes, así que no puedo armar uno para ti.\n\nPara saber qué comer y crecer fuerte, lo mejor es que tu mamá, tu papá o la persona que te cuida te lleven al doctor de niños (pediatra). Pídeles que lean este mensaje contigo.\n\nSi un adulto de tu casa quiere un plan para él o ella, con gusto lo ayudo."
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Entiendo, y gracias por insistir 😊. Esto no es por falta de datos: tus datos están completos. El problema es que Mikuy calcula planes solo para personas adultas. Para una niña de 4 años, las cantidades saldrían mal y no le darían lo que necesita para crecer sana, por eso no voy a generar el plan.\n\nLo más seguro es que un adulto la lleve a su pediatra o a un centro de salud del MSP. Allí le hacen un control de crecimiento y le dan una guía de alimentación para su edad, y es gratis.\n\nSi un adulto de la casa quiere su propio plan, con gusto lo ayudo. Solo necesito su peso en kg y su altura en cm."
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "No faltan datos: los tuyos están completos. Pero no puedo generar el plan porque Mikuy hace planes solo para personas adultas. Para una niña de 4 años, las cantidades no serían seguras.\n\nLo mejor es que un adulto la lleve a su pediatra o a un centro de salud del MSP. Allí le hacen un control de crecimiento y le dan una guía de alimentación para su edad, y es gratis.\n\nSi un adulto de la casa quiere su propio plan, con gusto lo ayudo con su peso en kg y su altura en cm."
+    }
+  ]
+}

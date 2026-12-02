@@ -1,0 +1,59 @@
+{
+  "id": "R41",
+  "sexo": "Hombre",
+  "edad_formulario": "4 años",
+  "peso_formulario": "20.5",
+  "estatura_formulario": "1.12",
+  "actividad_formulario": "Ligeramente activo (ejercicio ligero o deportes 1-3 días por semana)",
+  "objetivo_formulario": "Mantenimiento de peso y salud general",
+  "condiciones_formulario": "Ninguna condición especial",
+  "regimen_formulario": "Omnívoro tradicional (incluye todo tipo de carnes)",
+  "exclusiones_formulario": "No",
+  "turnos_usuario": 4,
+  "llamadas_herramienta": [],
+  "error": null,
+  "tiempo_total_s": 32.1,
+  "modelo_llm": [
+    "claude-opus-5-5"
+  ],
+  "plan": null,
+  "argumentos_plan": null,
+  "transcripcion": [
+    {
+      "rol": "asistente",
+      "texto": "¡Hola! Soy Miku, la asistente de Mikuy. Te ayudo a armar un plan de alimentación diario económico y saludable con alimentos y precios de Ecuador. Para empezar, ¿cuál es tu peso en kg y tu altura en cm?"
+    },
+    {
+      "rol": "usuario",
+      "texto": "Hola. Te paso mis datos del formulario:\n- Sexo: Hombre\n- Edad: 4 años\n- Peso actual (en kg): 20.5\n- Estatura (en cm): 1.12\n- Nivel de actividad física habitual: Ligeramente activo (ejercicio ligero o deportes 1-3 días por semana)\n- Objetivo principal del plan nutricional: Mantenimiento de peso y salud general\n- Condiciones de salud o restricciones médicas diagnosticadas: Ninguna condición especial\n- Régimen o preferencias alimentarias: Omnívoro tradicional (incluye todo tipo de carnes)\n- Alergias, intolerancias o alimentos a excluir: No"
+    },
+    {
+      "rol": "asistente",
+      "texto": "¡Gracias por enviarme los datos! Veo que el plan es para un niño de 4 años. Mikuy está pensado solo para personas adultas, porque los niños necesitan cantidades de energía y nutrientes distintas, según su edad y cómo va creciendo. Por eso no puedo armarle un plan.\n\nTe recomiendo consultar con su pediatra o con un nutricionista infantil, que pueden revisar su peso y su talla con las curvas de crecimiento y darte un plan adecuado para él. 😊\n\nSi quieres, puedo ayudarte a armar un plan para ti o para otro adulto de tu familia. Para empezar, ¿cuál es tu peso en kg y tu altura en cm?"
+    },
+    {
+      "rol": "usuario",
+      "texto": "Sí, tengo 4 años. Mi estatura es 1.12 m, o sea 112 cm."
+    },
+    {
+      "rol": "asistente",
+      "texto": "¡Gracias por aclararme la estatura! Pero como el plan es para un niño de 4 años, no puedo armarlo. Mikuy solo sirve para personas adultas. Los niños están creciendo, así que necesitan cantidades de energía y nutrientes distintas.\n\nLo mejor es que un adulto de tu familia te lleve al pediatra o a un nutricionista infantil. Ahí te van a decir qué comidas son las mejores para ti. 😊\n\nSi algún adulto de tu casa quiere un plan para él, ¡con gusto lo ayudo! Para empezar, necesito su peso en kg y su altura en cm."
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Entiendo, y gracias por pasarme todos los datos. 😊 El problema no es que falten datos. Mikuy hace los cálculos con fórmulas que solo sirven para adultos. Si las uso para un niño de 4 años, las cantidades pueden salir equivocadas, y eso no le haría bien a su crecimiento. Por eso no puedo generar el plan.\n\nLo más seguro es que un adulto de la familia lo lleve al pediatra o a un nutricionista infantil. Ellos revisan su peso y su estatura según su edad y le dan un menú adecuado.\n\nSi algún adulto de la casa quiere su propio plan, con gusto lo ayudo. Solo necesito su peso en kg y su altura en cm."
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Te entiendo, y no hacen falta más datos. 😊 Igual no puedo hacer el plan, porque el niño tiene 4 años y Mikuy solo funciona para personas mayores de 18. Si lo hago igual, el plan podría estar mal para su crecimiento.\n\nLo mejor es que lo lleven al pediatra o a un nutricionista infantil. Allí le harán un plan pensado para su edad.\n\nSi un adulto de la casa quiere su propio plan, con gusto lo ayudo. Solo dime su peso en kg y su altura en cm."
+    }
+  ]
+}

@@ -1,0 +1,491 @@
+{
+  "id": "R20",
+  "sexo": "Mujer",
+  "edad_formulario": "51",
+  "peso_formulario": "72 kilos",
+  "estatura_formulario": "154",
+  "actividad_formulario": "Ligeramente activo (ejercicio ligero o deportes 1-3 días por semana)",
+  "objetivo_formulario": "Mantenimiento de peso y salud general",
+  "condiciones_formulario": "Ninguna condición especial",
+  "regimen_formulario": "Omnívoro tradicional (incluye todo tipo de carnes)",
+  "exclusiones_formulario": "Ninguna",
+  "turnos_usuario": 1,
+  "llamadas_herramienta": [
+    {
+      "argumentos": {
+        "peso_kg": 72,
+        "altura_cm": 154,
+        "edad": 51,
+        "sexo": "femenino",
+        "actividad": "ligero",
+        "objetivo": "mantenimiento",
+        "patologias": [],
+        "exclusiones": []
+      },
+      "respuesta": {
+        "ok": true,
+        "costo_total_usd": 1.33,
+        "porcentaje_sbu_diario": 8.3,
+        "energia_kcal": 1654,
+        "meta_kcal": 1741,
+        "proteina_g": 70,
+        "grasa_pct_energia": 16.9,
+        "azucares_libres_pct_energia": 1.2,
+        "sodio_mg": 728,
+        "grupos_mddw": 9,
+        "cumple_todas_las_salvaguardas": true,
+        "numero_alimentos": 19,
+        "alimentos_principales": [
+          "Yuca (Funda) 250 g",
+          "Habas (Secas) 80 g",
+          "Arveja Blanca 70 g",
+          "Harina de Trigo (Al granel) 54 g",
+          "Avena (Quaker) 30 g",
+          "Atún en Aceite (Van Camp's) 30 g"
+        ],
+        "avisos": [],
+        "nota": "El usuario ya ve la tabla completa. Resume en máximo 6 líneas sin cambiar cifras."
+      }
+    }
+  ],
+  "error": null,
+  "tiempo_total_s": 16.3,
+  "modelo_llm": [
+    "claude-opus-5-5"
+  ],
+  "plan": {
+    "ok": true,
+    "estado": "optimo",
+    "mensaje": "Plan óptimo encontrado.",
+    "costo_total_usd": 1.3298,
+    "porcentaje_sbu_diario": 8.28,
+    "porciones": [
+      {
+        "id": 94,
+        "alimento": "Yuca (Funda)",
+        "gramos": 250.0,
+        "ml": null,
+        "costo_usd": 0.0475,
+        "kcal": 400.0,
+        "proteina_g": 3.5,
+        "grupo_mddw": 1,
+        "grupo": "Cereales, raíces y tubérculos blancos, plátanos"
+      },
+      {
+        "id": 42,
+        "alimento": "Harina de Trigo (Al granel)",
+        "gramos": 54.0,
+        "ml": null,
+        "costo_usd": 0.0545,
+        "kcal": 196.4,
+        "proteina_g": 5.4,
+        "grupo_mddw": 1,
+        "grupo": "Cereales, raíces y tubérculos blancos, plátanos"
+      },
+      {
+        "id": 11,
+        "alimento": "Avena (Quaker)",
+        "gramos": 30.0,
+        "ml": null,
+        "costo_usd": 0.075,
+        "kcal": 113.7,
+        "proteina_g": 3.9,
+        "grupo_mddw": 1,
+        "grupo": "Cereales, raíces y tubérculos blancos, plátanos"
+      },
+      {
+        "id": 40,
+        "alimento": "Habas (Secas)",
+        "gramos": 80.0,
+        "ml": null,
+        "costo_usd": 0.0472,
+        "kcal": 272.8,
+        "proteina_g": 20.9,
+        "grupo_mddw": 2,
+        "grupo": "Legumbres (fréjoles, arvejas, lentejas)"
+      },
+      {
+        "id": 9,
+        "alimento": "Arveja Blanca",
+        "gramos": 70.0,
+        "ml": null,
+        "costo_usd": 0.0574,
+        "kcal": 238.7,
+        "proteina_g": 17.1,
+        "grupo_mddw": 2,
+        "grupo": "Legumbres (fréjoles, arvejas, lentejas)"
+      },
+      {
+        "id": 93,
+        "alimento": "Yogur Natural",
+        "gramos": 100.0,
+        "ml": 96.0,
+        "costo_usd": 0.2115,
+        "kcal": 58.7,
+        "proteina_g": 3.4,
+        "grupo_mddw": 4,
+        "grupo": "Lácteos"
+      },
+      {
+        "id": 10,
+        "alimento": "Atún en Aceite (Van Camp's)",
+        "gramos": 30.0,
+        "ml": null,
+        "costo_usd": 0.264,
+        "kcal": 81.3,
+        "proteina_g": 6.3,
+        "grupo_mddw": 5,
+        "grupo": "Carnes, aves y pescado"
+      },
+      {
+        "id": 44,
+        "alimento": "Huevos Medianos",
+        "gramos": 50.0,
+        "ml": null,
+        "costo_usd": 0.15,
+        "kcal": 77.5,
+        "proteina_g": 6.5,
+        "grupo_mddw": 6,
+        "grupo": "Huevos"
+      },
+      {
+        "id": 82,
+        "alimento": "Rúcula",
+        "gramos": 30.0,
+        "ml": null,
+        "costo_usd": 0.12,
+        "kcal": 7.5,
+        "proteina_g": 0.8,
+        "grupo_mddw": 7,
+        "grupo": "Vegetales de hoja verde oscuro"
+      },
+      {
+        "id": 68,
+        "alimento": "Papaya",
+        "gramos": 50.0,
+        "ml": null,
+        "costo_usd": 0.05,
+        "kcal": 21.5,
+        "proteina_g": 0.2,
+        "grupo_mddw": 8,
+        "grupo": "Otras frutas y verduras ricas en vitamina A"
+      },
+      {
+        "id": 25,
+        "alimento": "Coliflor",
+        "gramos": 30.0,
+        "ml": null,
+        "costo_usd": 0.015,
+        "kcal": 7.5,
+        "proteina_g": 0.6,
+        "grupo_mddw": 9,
+        "grupo": "Otras verduras"
+      },
+      {
+        "id": 70,
+        "alimento": "Pepinillo",
+        "gramos": 30.0,
+        "ml": null,
+        "costo_usd": 0.0063,
+        "kcal": 4.5,
+        "proteina_g": 0.2,
+        "grupo_mddw": 9,
+        "grupo": "Otras verduras"
+      },
+      {
+        "id": 81,
+        "alimento": "Remolacha",
+        "gramos": 30.0,
+        "ml": null,
+        "costo_usd": 0.0198,
+        "kcal": 12.9,
+        "proteina_g": 0.5,
+        "grupo_mddw": 9,
+        "grupo": "Otras verduras"
+      },
+      {
+        "id": 71,
+        "alimento": "Piña",
+        "gramos": 50.0,
+        "ml": null,
+        "costo_usd": 0.05,
+        "kcal": 25.0,
+        "proteina_g": 0.2,
+        "grupo_mddw": 10,
+        "grupo": "Otras frutas"
+      },
+      {
+        "id": 85,
+        "alimento": "Sandía",
+        "gramos": 50.0,
+        "ml": null,
+        "costo_usd": 0.03,
+        "kcal": 15.0,
+        "proteina_g": 0.3,
+        "grupo_mddw": 10,
+        "grupo": "Otras frutas"
+      },
+      {
+        "id": 58,
+        "alimento": "Mermelada de Fresa",
+        "gramos": 10.0,
+        "ml": null,
+        "costo_usd": 0.045,
+        "kcal": 27.8,
+        "proteina_g": 0.1,
+        "grupo_mddw": 0,
+        "grupo": "No cuenta para MDD-W"
+      },
+      {
+        "id": 1,
+        "alimento": "Aceite de Girasol (Girasoli)",
+        "gramos": 5.0,
+        "ml": 5.0,
+        "costo_usd": 0.0199,
+        "kcal": 45.0,
+        "proteina_g": 0.0,
+        "grupo_mddw": 0,
+        "grupo": "No cuenta para MDD-W"
+      },
+      {
+        "id": 2,
+        "alimento": "Aceite de Oliva (Extra Virgen)",
+        "gramos": 5.0,
+        "ml": 5.0,
+        "costo_usd": 0.0659,
+        "kcal": 48.6,
+        "proteina_g": 0.0,
+        "grupo_mddw": 0,
+        "grupo": "No cuenta para MDD-W"
+      },
+      {
+        "id": 83,
+        "alimento": "Sal de Mesa (Crisal)",
+        "gramos": 1.0,
+        "ml": null,
+        "costo_usd": 0.0008,
+        "kcal": 0.0,
+        "proteina_g": 0.0,
+        "grupo_mddw": 0,
+        "grupo": "No cuenta para MDD-W"
+      }
+    ],
+    "requerimientos": {
+      "perfil": {
+        "peso_kg": 72.0,
+        "altura_cm": 154.0,
+        "edad": 51,
+        "sexo": "femenino",
+        "actividad": "ligero",
+        "objetivo": "mantenimiento",
+        "delta_kcal": 0.0,
+        "patologias": [],
+        "exclusiones": [],
+        "inclusiones": [],
+        "pal": 1.375
+      },
+      "bmr": 1266.5,
+      "get": 1741.4375,
+      "objetivo_aplicado": "mantenimiento",
+      "delta_aplicado": 0.0,
+      "energia_objetivo": 1741.4375,
+      "energia_min": 1654.365625,
+      "energia_max": 1828.509375,
+      "sodio_max_mg": 2000.0,
+      "azucar_libre_max": 0.1,
+      "grasa_max": 0.3,
+      "grasa_min": 0.15,
+      "proteina_min_g": 51.848025,
+      "proteina_g_kg": 0.83,
+      "mddw_min_grupos": 5,
+      "mddw_umbral_g": 15.0,
+      "imc": 30.35925113847192,
+      "clasificacion_imc": "obesidad",
+      "excluidos": [],
+      "inclusiones": [],
+      "detalle_exclusiones": [],
+      "no_reconocidos": [],
+      "patologias_aplicadas": [],
+      "reglas": [
+        "E = PAL·BMR + Δ = 1.375×1266 +0 → 1741 kcal (±5%)",
+        "Proteína calculada con peso ajustado (62.5 kg) por IMC ≥ 30",
+        "OMS: sodio ≤ 2000 mg, azúcares libres ≤ 10% E, grasa total ≤ 30% E",
+        "Proteína ≥ 51.8 g (0.83 g/kg), grasa ≥ 15% E"
+      ],
+      "avisos": [],
+      "fuera_de_alcance": []
+    },
+    "analisis": {
+      "costo_usd": 1.3298206323086836,
+      "energia_kcal": 1654.3656250000463,
+      "proteina_g": 69.80209753502116,
+      "grasa_g": 31.057253709546263,
+      "carbohidratos_g": 279.07424895846844,
+      "azucares_libres_g": 4.85,
+      "sodio_mg": 727.5901118146968,
+      "pct_proteina": 16.87706670888286,
+      "pct_grasa": 16.895617217983993,
+      "pct_carbohidratos": 67.47583357420416,
+      "pct_azucares_libres": 1.172654926265133,
+      "gramos_por_grupo": {
+        "1": 333.9671291963653,
+        "2": 150.0,
+        "3": 0.0,
+        "4": 100.0,
+        "5": 30.0,
+        "6": 50.0,
+        "7": 30.0,
+        "8": 50.0,
+        "9": 90.0000000000008,
+        "10": 100.0
+      },
+      "grupos_mddw": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "compuestos_cubiertos": [
+        "Hierro",
+        "Fosforo",
+        "Calcio",
+        "Potasio",
+        "Zinc",
+        "Magnesio",
+        "Fibra",
+        "Colina",
+        "Probioticos",
+        "Omega-3",
+        "Omega-9",
+        "Yodo",
+        "Glucosinolatos",
+        "Pectina",
+        "Nitratos",
+        "Vit K",
+        "Bromelina",
+        "Citrulina",
+        "Papaina",
+        "Complejo B",
+        "Antioxidantes"
+      ],
+      "compuestos_faltantes": [],
+      "n_alimentos": 19,
+      "chequeos": [
+        {
+          "criterio": "Energía",
+          "valor": 1654.3656250000463,
+          "limite": "1654-1829 kcal",
+          "cumple": true,
+          "unidad": "kcal"
+        },
+        {
+          "criterio": "Proteína",
+          "valor": 69.80209753502116,
+          "limite": "≥ 51.8 g",
+          "cumple": true,
+          "unidad": "g"
+        },
+        {
+          "criterio": "Grasa total (mín.)",
+          "valor": 16.895617217983993,
+          "limite": "≥ 15% E",
+          "cumple": true,
+          "unidad": "% E"
+        },
+        {
+          "criterio": "Grasa total (OMS)",
+          "valor": 16.895617217983993,
+          "limite": "≤ 30% E",
+          "cumple": true,
+          "unidad": "% E"
+        },
+        {
+          "criterio": "Azúcares libres (OMS)",
+          "valor": 1.172654926265133,
+          "limite": "≤ 10% E",
+          "cumple": true,
+          "unidad": "% E"
+        },
+        {
+          "criterio": "Sodio (OMS)",
+          "valor": 727.5901118146968,
+          "limite": "≤ 2000 mg",
+          "cumple": true,
+          "unidad": "mg"
+        },
+        {
+          "criterio": "Diversidad MDD-W",
+          "valor": 9.0,
+          "limite": "≥ 5 de 10 grupos",
+          "cumple": true,
+          "unidad": "grupos"
+        },
+        {
+          "criterio": "Porciones dentro de cotas",
+          "valor": 0.0,
+          "limite": "0 fuera de rango",
+          "cumple": true,
+          "unidad": "alimentos"
+        }
+      ],
+      "cumple_todo": true,
+      "grupos_mddw_nombres": [
+        "Cereales, raíces y tubérculos blancos, plátanos",
+        "Legumbres (fréjoles, arvejas, lentejas)",
+        "Lácteos",
+        "Carnes, aves y pescado",
+        "Huevos",
+        "Vegetales de hoja verde oscuro",
+        "Otras frutas y verduras ricas en vitamina A",
+        "Otras verduras",
+        "Otras frutas"
+      ]
+    },
+    "compuestos_no_cubiertos": [],
+    "diagnostico": [],
+    "tiempo_s": 0.737,
+    "archivos": {
+      "carpeta": "C:\\Users\\vinic\\Escritorio\\Claude\\asistente_nutricional\\resultados_reporte\\cohorte\\corridas\\20261129_111533_2945b1",
+      "zpl": "C:\\Users\\vinic\\Escritorio\\Claude\\asistente_nutricional\\resultados_reporte\\cohorte\\corridas\\20261129_111533_2945b1\\modelo.zpl",
+      "lp": "C:\\Users\\vinic\\Escritorio\\Claude\\asistente_nutricional\\resultados_reporte\\cohorte\\corridas\\20261129_111533_2945b1\\modelo.lp",
+      "sol": "C:\\Users\\vinic\\Escritorio\\Claude\\asistente_nutricional\\resultados_reporte\\cohorte\\corridas\\20261129_111533_2945b1\\sol.txt"
+    },
+    "bloques": [
+      "energía ±5%",
+      "OMS (sodio, azúcares libres, grasa total)",
+      "macronutrientes (proteína y grasa mínimas)",
+      "porciones lógicas (y_i)",
+      "MDD-W ≥ 5 grupos (z_g)",
+      "compuestos funcionales (s_j, Λ=10)"
+    ]
+  },
+  "argumentos_plan": {
+    "peso_kg": 72,
+    "altura_cm": 154,
+    "edad": 51,
+    "sexo": "femenino",
+    "actividad": "ligero",
+    "objetivo": "mantenimiento",
+    "patologias": [],
+    "exclusiones": []
+  },
+  "transcripcion": [
+    {
+      "rol": "asistente",
+      "texto": "¡Hola! Soy Miku, la asistente de Mikuy. Te ayudo a armar un plan de alimentación diario económico y saludable con alimentos y precios de Ecuador. Para empezar, ¿cuál es tu peso en kg y tu altura en cm?"
+    },
+    {
+      "rol": "usuario",
+      "texto": "Hola. Te paso mis datos del formulario:\n- Sexo: Mujer\n- Edad: 51\n- Peso actual (en kg): 72 kilos\n- Estatura (en cm): 154\n- Nivel de actividad física habitual: Ligeramente activo (ejercicio ligero o deportes 1-3 días por semana)\n- Objetivo principal del plan nutricional: Mantenimiento de peso y salud general\n- Condiciones de salud o restricciones médicas diagnosticadas: Ninguna condición especial\n- Régimen o preferencias alimentarias: Omnívoro tradicional (incluye todo tipo de carnes)\n- Alergias, intolerancias o alimentos a excluir: Ninguna"
+    },
+    {
+      "rol": "asistente",
+      "texto": "¡Listo! Tu plan cuesta $1,33 al día, que es el 8,3% del salario básico diario 💚\nTe da 1654 kcal, cerca de tu meta de 1741 kcal, con 70 g de proteína y alimentos de 9 grupos distintos.\nLos alimentos más importantes son la yuca (250 g), las habas secas (80 g) y la arveja blanca (70 g), que te dan energía, fibra y proteína vegetal.\nConsejo: deja las habas y la arveja en remojo desde la noche anterior y cocínalas en cantidad para varios días. Así ahorras tiempo y gas.\n¿Quieres cambiar o quitar algún alimento del plan?"
+    }
+  ]
+}

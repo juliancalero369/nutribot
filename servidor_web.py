@@ -260,7 +260,7 @@ class ServidorMiku(ThreadingHTTPServer):
 
 class ManejadorMiku(BaseHTTPRequestHandler):
     server: ServidorMiku
-    server_version = "Miku"
+    server_version = "NutriBot"
     sys_version = ""
 
     # -- utilidades -------------------------------------------------------------
@@ -345,7 +345,7 @@ class ManejadorMiku(BaseHTTPRequestHandler):
             else:
                 self._enviar(HTTPStatus.OK, reporte_descargable(sesion.agente.ultimo_resultado).encode("utf-8"),
                              "text/plain; charset=utf-8",
-                             {"Content-Disposition": 'attachment; filename="plan_miku.txt"'})
+                             {"Content-Disposition": 'attachment; filename="plan_nutribot.txt"'})
         else:
             self._json(HTTPStatus.NOT_FOUND, {"error": "No existe."})
 
@@ -401,7 +401,7 @@ class ManejadorMiku(BaseHTTPRequestHandler):
             self._json(HTTPStatus.BAD_REQUEST, {"error": f"El mensaje supera {MAX_MENSAJE} caracteres."})
             return
         if not sesion.candado.acquire(blocking=False):
-            self._json(HTTPStatus.CONFLICT, {"error": "Miku todavía está respondiendo tu mensaje anterior."})
+            self._json(HTTPStatus.CONFLICT, {"error": "NutriBot todavía está respondiendo tu mensaje anterior."})
             return
         try:
             agente = sesion.agente
@@ -479,7 +479,7 @@ def _ip_local() -> str:
 
 def main(argv: list[str] | None = None) -> int:
     _configurar_consola()
-    parser = argparse.ArgumentParser(description="Miku en el navegador (con contraseña NUTRI_CLAVE_WEB).")
+    parser = argparse.ArgumentParser(description="NutriBot en el navegador (con contraseña NUTRI_CLAVE_WEB).")
     parser.add_argument("--host", default="127.0.0.1",
                         help="127.0.0.1 = solo esta PC o el túnel (defecto); 0.0.0.0 = también la red local")
     parser.add_argument("--puerto", type=int, default=8000)
@@ -517,7 +517,7 @@ def main(argv: list[str] | None = None) -> int:
     except OSError as exc:
         print(f"[Web] No se pudo abrir el puerto {args.puerto}: {exc}. Pruebe con --puerto 8080.")
         return 1
-    print(f"Miku en el navegador · motor: {args.motor} · Ctrl+C para detener")
+    print(f"NutriBot en el navegador · motor: {args.motor} · Ctrl+C para detener")
     print(f"  En esta PC:      http://127.0.0.1:{args.puerto}")
     if args.host == "0.0.0.0":
         print(f"  En la red local: http://{_ip_local()}:{args.puerto}  (permita Python en el Firewall de Windows)")

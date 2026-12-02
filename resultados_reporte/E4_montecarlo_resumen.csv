@@ -1,0 +1,5 @@
+﻿perfil,viajes,factibles_pct,costo_nominal_usd,costo_medio_usd,costo_desv_usd,cv_costo_pct,costo_p5_usd,costo_p50_usd,costo_p95_usd,variacion_media_abs_pct,cumple_todo_tras_error_pct,tiempo_mediano_s,cumple_Energía_pct,cumple_Proteína_pct,cumple_Grasa total (mín.)_pct,cumple_Grasa total (OMS)_pct,cumple_Azúcares libres (OMS)_pct,cumple_Sodio (OMS)_pct,cumple_Diversidad MDD-W_pct
+P1,300,100.0,2.2018,2.2102,0.1314,5.95,2.0076,2.2037,2.4225,4.32,33.7,0.704,49.3,48.7,95.0,99.3,100.0,100.0,100.0
+P2,300,100.0,1.4939,1.4572,0.1225,8.41,1.2388,1.4794,1.6274,6.25,23.3,0.497,51.0,100.0,61.7,99.0,100.0,100.0,100.0
+P3,300,100.0,1.0919,1.0759,0.0913,8.48,0.8882,1.0934,1.2036,6.07,15.7,0.432,48.3,99.0,51.0,100.0,100.0,100.0,100.0
+P4,300,100.0,1.6313,1.6022,0.1236,7.72,1.3747,1.6108,1.7876,5.61,22.7,0.375,67.0,46.0,100.0,100.0,100.0,100.0,100.0

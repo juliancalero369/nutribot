@@ -1,0 +1,59 @@
+{
+  "id": "R26",
+  "sexo": "Hombre",
+  "edad_formulario": "14",
+  "peso_formulario": "50 kg",
+  "estatura_formulario": "167cm",
+  "actividad_formulario": "Moderadamente activo (ejercicio moderado o deportes 3-5 días por semana)",
+  "objetivo_formulario": "Ganancia de masa muscular / Rendimiento deportivo",
+  "condiciones_formulario": "Ninguna condición especial",
+  "regimen_formulario": "Omnívoro tradicional (incluye todo tipo de carnes)",
+  "exclusiones_formulario": "",
+  "turnos_usuario": 4,
+  "llamadas_herramienta": [],
+  "error": null,
+  "tiempo_total_s": 36.7,
+  "modelo_llm": [
+    "claude-opus-5-5"
+  ],
+  "plan": null,
+  "argumentos_plan": null,
+  "transcripcion": [
+    {
+      "rol": "asistente",
+      "texto": "¡Hola! Soy Miku, la asistente de Mikuy. Te ayudo a armar un plan de alimentación diario económico y saludable con alimentos y precios de Ecuador. Para empezar, ¿cuál es tu peso en kg y tu altura en cm?"
+    },
+    {
+      "rol": "usuario",
+      "texto": "Hola. Te paso mis datos del formulario:\n- Sexo: Hombre\n- Edad: 14\n- Peso actual (en kg): 50 kg\n- Estatura (en cm): 167cm\n- Nivel de actividad física habitual: Moderadamente activo (ejercicio moderado o deportes 3-5 días por semana)\n- Objetivo principal del plan nutricional: Ganancia de masa muscular / Rendimiento deportivo\n- Condiciones de salud o restricciones médicas diagnosticadas: Ninguna condición especial\n- Régimen o preferencias alimentarias: Omnívoro tradicional (incluye todo tipo de carnes)\n- Alergias, intolerancias o alimentos a excluir: (sin respuesta)"
+    },
+    {
+      "rol": "asistente",
+      "texto": "¡Gracias por enviarme tus datos! 😊 Como tienes 14 años, no puedo armarte un plan de alimentación. Los planes de Mikuy están hechos solo para adultos. A tu edad todavía estás creciendo, así que lo que necesitas comer es distinto y conviene que lo vea un profesional.\n\nTe recomiendo que, junto con tus papás o tu representante, vayas a un nutricionista o a un médico pediatra o de medicina deportiva. Ellos te pueden armar un plan seguro para ganar músculo y rendir mejor en tu deporte.\n\nMientras tanto, unos consejos generales: come tus tres comidas principales, incluye frutas, verduras, granos y proteínas como huevo, pollo, fréjol o lenteja, toma bastante agua y duerme bien. ¡Mucho éxito con el deporte! 💪"
+    },
+    {
+      "rol": "usuario",
+      "texto": "Sí, tengo 14 años."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Gracias por confirmarme tu edad 😊. Como tienes 14 años, no puedo armarte un plan con Mikuy, porque solo está hecho para adultos. Tu cuerpo todavía está creciendo y lo que necesitas comer cambia mucho según tu desarrollo y tu deporte.\n\nLo mejor es que, con tus papás o tu representante, vayas a un nutricionista o a un pediatra. En los centros de salud del MSP te pueden atender sin costo. Ellos te ayudarán a ganar músculo de forma segura.\n\nSi tienes alguna duda general sobre alimentación saludable, con gusto te cuento. ¡Sigue dándole duro al deporte! 💪"
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Te entiendo, y está muy bien que quieras cuidar tu alimentación 😊. El problema no es que falten datos, es tu edad: Mikuy calcula las porciones con fórmulas para adultos. Si las uso contigo, te podría dar menos energía de la que necesitas para crecer y hacer deporte. Por eso no puedo generar el plan.\n\nLo más seguro es que, con tus papás o tu representante, vayas a un nutricionista o a un pediatra. En los centros de salud del MSP te atienden sin costo.\n\nMientras tanto: come tres comidas y uno o dos refrigerios al día. Incluye proteína en cada comida, como huevo, pollo, pescado, fréjol, lenteja o leche. Suma arroz, papa, verde o avena para tener energía, frutas y verduras, bastante agua y duerme bien. ¡Ánimo! 💪"
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "No te faltan datos, me diste todo lo necesario 👍. Pero por tener 14 años no puedo generar el plan: Mikuy está hecho solo para adultos, y un plan para adultos no cubriría bien lo que tu cuerpo necesita mientras creces y entrenas.\n\nPídeles a tus papás o a tu representante que te lleven a un nutricionista o a un pediatra. En los centros de salud del MSP te atienden gratis. Si quieres, puedo resolverte dudas generales, por ejemplo qué comer antes o después de entrenar. 💪"
+    }
+  ]
+}

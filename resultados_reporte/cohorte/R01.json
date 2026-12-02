@@ -1,0 +1,59 @@
+{
+  "id": "R01",
+  "sexo": "Hombre",
+  "edad_formulario": "31",
+  "peso_formulario": "1.7",
+  "estatura_formulario": "166",
+  "actividad_formulario": "Moderadamente activo (ejercicio moderado o deportes 3-5 días por semana)",
+  "objetivo_formulario": "Mantenimiento de peso y salud general",
+  "condiciones_formulario": "Ninguna condición especial",
+  "regimen_formulario": "Omnívoro tradicional (incluye todo tipo de carnes)",
+  "exclusiones_formulario": "No",
+  "turnos_usuario": 4,
+  "llamadas_herramienta": [],
+  "error": null,
+  "tiempo_total_s": 40.0,
+  "modelo_llm": [
+    "claude-opus-5-5"
+  ],
+  "plan": null,
+  "argumentos_plan": null,
+  "transcripcion": [
+    {
+      "rol": "asistente",
+      "texto": "¡Hola! Soy Miku, la asistente de Mikuy. Te ayudo a armar un plan de alimentación diario económico y saludable con alimentos y precios de Ecuador. Para empezar, ¿cuál es tu peso en kg y tu altura en cm?"
+    },
+    {
+      "rol": "usuario",
+      "texto": "Hola. Te paso mis datos del formulario:\n- Sexo: Hombre\n- Edad: 31\n- Peso actual (en kg): 1.7\n- Estatura (en cm): 166\n- Nivel de actividad física habitual: Moderadamente activo (ejercicio moderado o deportes 3-5 días por semana)\n- Objetivo principal del plan nutricional: Mantenimiento de peso y salud general\n- Condiciones de salud o restricciones médicas diagnosticadas: Ninguna condición especial\n- Régimen o preferencias alimentarias: Omnívoro tradicional (incluye todo tipo de carnes)\n- Alergias, intolerancias o alimentos a excluir: No"
+    },
+    {
+      "rol": "asistente",
+      "texto": "¡Gracias por tus datos! Ya tengo casi todo: hombre de 31 años, 166 cm, con actividad moderada, que quiere mantener su peso, sin condiciones de salud y sin alimentos que evitar. Solo hay un detalle: en el peso pusiste 1.7 kg, y parece que ahí se coló la estatura. ¿Me confirmas cuál es tu peso actual en kilogramos? Con ese dato te armo tu plan al toque."
+    },
+    {
+      "rol": "usuario",
+      "texto": "No estoy seguro de mi peso; en el formulario puse 1.7. Mi estatura es 166 cm."
+    },
+    {
+      "rol": "asistente",
+      "texto": "¡No hay problema! El 1.7 no puede ser tu peso, porque sería menos de 2 kilos 😊. Parece más bien una estatura en metros. Necesito tu peso real para calcular bien tus porciones, y no quiero adivinarlo. ¿Puedes pesarte en una balanza en casa, en la farmacia o en el gimnasio? Si no, dime un aproximado de la última vez que te pesaste (por ejemplo, 65 kg). Apenas me lo pases, te armo tu plan."
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Entiendo, y me gustaría ayudarte ya mismo, pero sin tu peso no puedo armar el plan. Las calorías y las porciones dependen directamente de ese dato. Si uso 1.7 kg o me invento un número, el plan saldría mal y podrías comer de menos o de más. Te dejo unas opciones fáciles:\n• Pésate en una farmacia, en el gimnasio o en un centro de salud. Suele ser gratis o costar unos centavos.\n• Si te pesaron hace poco en una consulta médica, usa ese número aproximado.\nTus demás datos ya los tengo guardados. Cuando sepas tu peso, solo escríbeme el número (por ejemplo, \"68 kg\") y te genero el plan al instante. 💪"
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Lo siento de verdad, pero con un peso de 1.7 kg no puedo generar el plan: no es posible para un adulto y el cálculo saldría totalmente equivocado. Tampoco puedo inventarme un peso, porque podría recomendarte cantidades que no te convienen. Ya tengo listos todos tus demás datos (31 años, 166 cm, actividad moderada, mantenimiento, omnívoro y sin alergias). Me falta solo ese número. Cuando puedas pesarte o recuerdes un aproximado, escríbeme algo como \"70 kg\" y te armo el plan enseguida. 😊"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 bot_agent.py
 ============
 
-Capa conversacional de Miku, la asistente nutricional de Mikuy (CLI). Tres motores de chat:
+Capa conversacional de NutriBot, la asistente nutricional de Mikuy (CLI). Tres motores de chat:
 Gemini (API de Google AI Studio, defecto), Claude Code (suscripción) y la API de Claude.
 
 Flujo de cada turno:
@@ -80,7 +80,7 @@ GRUPOS_CORTOS: Final[dict[int, str]] = {
     8: "Frutas/verduras vit. A", 9: "Otras verduras", 10: "Otras frutas",
 }
 
-SALUDO: Final[str] = ("¡Hola! Soy Miku, la asistente de Mikuy. Te ayudo a armar un plan de alimentación diario económico y "
+SALUDO: Final[str] = ("¡Hola! Soy NutriBot, la asistente de Mikuy. Te ayudo a armar un plan de alimentación diario económico y "
                       "saludable con alimentos y precios de Ecuador. Para empezar, ¿cuál es tu peso en kg "
                       "y tu altura en cm?")
 RESPUESTA_RECHAZO: Final[str] = ("No puedo ayudarte con esa solicitud. Si quieres, seguimos con tu plan de "
@@ -129,7 +129,7 @@ HERRAMIENTA_OPTIMIZAR_DIETA: Final[dict[str, Any]] = {
     },
 }
 
-PROMPT_SISTEMA: Final[str] = f"""Eres Miku, la asistente nutricional de Mikuy: amable y habla español de Ecuador.
+PROMPT_SISTEMA: Final[str] = f"""Eres NutriBot, la asistente nutricional de Mikuy: amable y habla español de Ecuador.
 Tu trabajo es conversar para obtener los datos del usuario, llamar a la herramienta optimizar_dieta
 y explicar el resultado con palabras sencillas. La conversación ya empezó con este saludo tuyo:
 "{SALUDO}"
@@ -944,7 +944,7 @@ def turno_seguro(agente: AgenteNutricional, texto: str) -> tuple[str, bool]:
 
 def modo_chat(agente: AgenteNutricional) -> int:
     print(_linea("="))
-    print(f" Miku · Asistente nutricional de Mikuy (MILP, OMS/FAO) · modelo: {agente.modelo}")
+    print(f" NutriBot · Asistente nutricional de Mikuy (MILP, OMS/FAO) · modelo: {agente.modelo}")
     print(_linea("="))
     print(AYUDA_CHAT)
     print(f"\nAsistente: {SALUDO}")
@@ -982,7 +982,7 @@ def modo_chat(agente: AgenteNutricional) -> int:
 
 def main(argv: Sequence[str] | None = None) -> int:
     _configurar_consola()
-    parser = argparse.ArgumentParser(description="Miku, asistente nutricional MILP de Mikuy (LLM + ZIMPL + SCIP).")
+    parser = argparse.ArgumentParser(description="NutriBot, asistente nutricional MILP de Mikuy (LLM + ZIMPL + SCIP).")
     parser.add_argument("--motor", default="gemini", choices=["gemini", "claude-code", "api"],
                         help="gemini: API de Gemini con GEMINI_API_KEY (defecto); claude-code: Claude Code con tu "
                              "suscripción; api: API de Claude con ANTHROPIC_API_KEY")

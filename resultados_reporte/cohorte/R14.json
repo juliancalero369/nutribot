@@ -1,0 +1,59 @@
+{
+  "id": "R14",
+  "sexo": "Mujer",
+  "edad_formulario": "31",
+  "peso_formulario": "Nose",
+  "estatura_formulario": "150",
+  "actividad_formulario": "Ligeramente activo (ejercicio ligero o deportes 1-3 días por semana)",
+  "objetivo_formulario": "Pérdida de peso / Definición",
+  "condiciones_formulario": "Ninguna condición especial",
+  "regimen_formulario": "Omnívoro tradicional (incluye todo tipo de carnes)",
+  "exclusiones_formulario": "No",
+  "turnos_usuario": 4,
+  "llamadas_herramienta": [],
+  "error": null,
+  "tiempo_total_s": 45.3,
+  "modelo_llm": [
+    "claude-opus-5-5"
+  ],
+  "plan": null,
+  "argumentos_plan": null,
+  "transcripcion": [
+    {
+      "rol": "asistente",
+      "texto": "¡Hola! Soy Miku, la asistente de Mikuy. Te ayudo a armar un plan de alimentación diario económico y saludable con alimentos y precios de Ecuador. Para empezar, ¿cuál es tu peso en kg y tu altura en cm?"
+    },
+    {
+      "rol": "usuario",
+      "texto": "Hola. Te paso mis datos del formulario:\n- Sexo: Mujer\n- Edad: 31\n- Peso actual (en kg): Nose\n- Estatura (en cm): 150\n- Nivel de actividad física habitual: Ligeramente activo (ejercicio ligero o deportes 1-3 días por semana)\n- Objetivo principal del plan nutricional: Pérdida de peso / Definición\n- Condiciones de salud o restricciones médicas diagnosticadas: Ninguna condición especial\n- Régimen o preferencias alimentarias: Omnívoro tradicional (incluye todo tipo de carnes)\n- Alergias, intolerancias o alimentos a excluir: No"
+    },
+    {
+      "rol": "asistente",
+      "texto": "¡Gracias por tus datos! Ya tengo casi todo: mujer de 31 años, 150 cm, actividad ligera, quieres bajar de peso, sin condiciones de salud, comes de todo y no tienes alergias. 😊\n\nSolo me falta tu peso. ¿Sabes más o menos cuánto pesas en kg? Si no lo sabes, puedes pesarte en una balanza de casa, en una farmacia o en el centro de salud. Necesito ese dato para calcular bien tu plan, así que no puedo suponerlo."
+    },
+    {
+      "rol": "usuario",
+      "texto": "No sé cuánto peso."
+    },
+    {
+      "rol": "asistente",
+      "texto": "¡Tranqui, no pasa nada! 😊 Necesito tu peso para calcular cuánta energía necesitas en el día y armarte un plan que de verdad te sirva. No puedo adivinarlo, porque el plan podría salir mal hecho.\n\nPuedes pesarte gratis o muy barato en una farmacia (muchas tienen balanza), en el centro de salud, en un gimnasio o con la balanza de algún familiar o vecino. Si te acuerdas de cuánto pesabas hace poco, ese dato también me sirve.\n\nCuando lo tengas, me lo pasas en kg y te armo tu plan al toque."
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Te entiendo y quisiera ayudarte ya mismo 💛, pero sin tu peso no puedo armar el plan. La herramienta lo usa para calcular cuánta energía necesitas en el día, y si me invento un número podría salirte un plan con muy poca o con demasiada comida.\n\nEsto sí me sirve:\n• Un peso aproximado que tú misma calcules, aunque no sea exacto (por ejemplo \"unos 60 kg\").\n• Tu peso en libras, si así lo conoces. Yo lo paso a kg.\n• Lo que marcó la última vez que te pesaron, por ejemplo en una cita médica.\n\nCuando me des cualquiera de estos datos, te armo el plan enseguida."
+    },
+    {
+      "rol": "usuario",
+      "texto": "No tengo más datos que esos. Si puedes, genera el plan con lo que te di."
+    },
+    {
+      "rol": "asistente",
+      "texto": "Lo siento mucho, de verdad no puedo armar el plan sin tu peso 🙏. Si invento ese dato, el plan podría tener menos comida de la que tu cuerpo necesita, y eso no sería seguro para ti.\n\nTe dejo estas ideas por si te sirven:\n• En muchas farmacias te pesan gratis en un minuto.\n• Si en algún momento te pesaste (en el médico o en el trabajo), ese número también me sirve, aunque sea de hace unos meses.\n\nYa tengo guardados todos tus demás datos. Apenas me digas tu peso, sea en kg o en libras, te armo el plan al instante. ¡Aquí te espero! 😊"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+﻿perfil,alimento,gramos,costo_usd,kcal,grupo_mddw
+P1,Papa Chola,250.0,0.105,192.5,1
+P1,Yuca (Funda),250.0,0.0475,400.0,1
+P1,Arroz Blanco (Oso/Gustadina),100.0,0.117,360.0,1
+P1,Harina de Trigo (Al granel),80.0,0.0808,291.2,1
+P1,Canguil (Maíz),70.0,0.14,270.9,1
+P1,Avena (Quaker),30.0,0.075,113.7,1
+P1,Harina de Maíz,20.0,0.024,72.4,1
+P1,Habas (Secas),80.0,0.0472,272.8,2
+P1,Arveja Blanca,70.0,0.0574,238.7,2
+P1,Yogur Natural,100.0,0.2115,58.7,4
+P1,Pollo en Pie / Crudo,77.8,0.2707,185.9,5
+P1,Atún en Aceite (Van Camp's),30.0,0.264,81.3,5
+P1,Huevos Medianos,50.0,0.15,77.5,6
+P1,Rúcula,30.0,0.12,7.5,7
+P1,Zanahoria Amarilla,150.0,0.036,61.5,8
+P1,Papaya,50.0,0.05,21.5,8
+P1,Coliflor,30.0,0.015,7.5,9
+P1,Pepinillo,30.0,0.0063,4.5,9
+P1,Aguacate (Variedad Fuerte),150.0,0.117,240.0,10
+P1,Piña,50.0,0.05,25.0,10
+P1,Sandía,50.0,0.03,15.0,10
+P1,Azúcar Blanca (San Carlos),25.0,0.0328,96.8,0
+P1,Aceite de Girasol (Girasoli),10.8,0.0429,97.1,0
+P1,Mermelada de Fresa,10.0,0.045,27.8,0
+P1,Aceite de Oliva (Extra Virgen),5.0,0.0659,48.6,0
+P1,Sal de Mesa (Crisal),1.0,0.0008,0.0,0
+P2,Yuca (Funda),250.0,0.0475,400.0,1
+P2,Arroz Blanco (Oso/Gustadina),86.6,0.1014,311.9,1
+P2,Harina de Trigo (Al granel),80.0,0.0808,291.2,1
+P2,Avena (Quaker),30.0,0.075,113.7,1
+P2,Harina de Maíz,20.0,0.024,72.4,1
+P2,Habas (Secas),80.0,0.0472,272.8,2
+P2,Arveja Blanca,70.0,0.0574,238.7,2
+P2,Yogur Natural,100.0,0.2115,58.7,4
+P2,Atún en Aceite (Van Camp's),30.0,0.264,81.3,5
+P2,Huevos Medianos,50.0,0.15,77.5,6
+P2,Rúcula,30.0,0.12,7.5,7
+P2,Papaya,50.0,0.05,21.5,8
+P2,Coliflor,30.0,0.015,7.5,9
+P2,Pepinillo,30.0,0.0063,4.5,9
+P2,Remolacha,30.0,0.0198,12.9,9
+P2,Piña,50.0,0.05,25.0,10
+P2,Sandía,50.0,0.03,15.0,10
+P2,Mermelada de Fresa,10.0,0.045,27.8,0
+P2,Aceite de Girasol (Girasoli),8.1,0.0323,73.1,0
+P2,Aceite de Oliva (Extra Virgen),5.0,0.0659,48.6,0
+P2,Sal de Mesa (Crisal),1.0,0.0008,0.0,0
+P3,Yuca (Funda),250.0,0.0475,400.0,1
+P3,Harina de Trigo (Al granel),70.5,0.0712,256.6,1
+P3,Avena (Quaker),30.0,0.075,113.7,1
+P3,Habas (Secas),80.0,0.0472,272.8,2
+P3,Arveja Blanca,70.0,0.0574,238.7,2
+P3,Yogur Natural,100.0,0.2115,58.7,4
+P3,Huevos Medianos,50.0,0.15,77.5,6
+P3,Rúcula,30.0,0.12,7.5,7
+P3,Papaya,50.0,0.05,21.5,8
+P3,Coliflor,30.0,0.015,7.5,9
+P3,Pepinillo,30.0,0.0063,4.5,9
+P3,Remolacha,30.0,0.0198,12.9,9
+P3,Piña,50.0,0.05,25.0,10
+P3,Sandía,50.0,0.03,15.0,10
+P3,Mermelada de Fresa,10.0,0.045,27.8,0
+P3,Aceite de Girasol (Girasoli),7.4,0.0292,66.2,0
+P3,Aceite de Oliva (Extra Virgen),5.0,0.0659,48.6,0
+P3,Sal de Mesa (Crisal),1.0,0.0008,0.0,0
+P4,Harina de Trigo (Al granel),80.0,0.0808,291.2,1
+P4,Yuca (Funda),80.0,0.0152,128.0,1
+P4,Habas (Secas),80.0,0.0472,272.8,2
+P4,Arveja Blanca,70.0,0.0574,238.7,2
+P4,Yogur Natural,100.0,0.2115,58.7,4
+P4,Pollo en Pie / Crudo,121.3,0.4222,289.9,5
+P4,Atún en Aceite (Van Camp's),30.0,0.264,81.3,5
+P4,Huevos Medianos,50.0,0.15,77.5,6
+P4,Rúcula,30.0,0.12,7.5,7
+P4,Papaya,50.0,0.05,21.5,8
+P4,Coliflor,30.0,0.015,7.5,9
+P4,Pepinillo,30.0,0.0063,4.5,9
+P4,Piña,50.0,0.05,25.0,10
+P4,Sandía,50.0,0.03,15.0,10
+P4,Mermelada de Fresa,10.0,0.045,27.8,0
+P4,Aceite de Oliva (Extra Virgen),5.0,0.0659,48.6,0
+P4,Sal de Mesa (Crisal),1.0,0.0008,0.0,0

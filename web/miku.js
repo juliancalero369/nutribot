@@ -18,7 +18,7 @@ async function api(ruta, datos) {
   try {
     respuesta = await fetch(ruta, { credentials: "same-origin", ...opciones });
   } catch {
-    return { estado: 0, datos: { error: "Sin conexión con el servidor de Miku." } };
+    return { estado: 0, datos: { error: "Sin conexión con el servidor de NutriBot." } };
   }
   let cuerpo = {};
   try { cuerpo = await respuesta.json(); } catch { /* respuesta vacía */ }
@@ -135,7 +135,7 @@ async function enviar(evento) {
   $("texto").value = "";
   ajustarAltura();
   burbuja("usuario", texto);
-  const espera = burbuja("miku", "Miku está pensando…", "pensando");
+  const espera = burbuja("miku", "NutriBot está pensando…", "pensando");
   $("enviar").disabled = true;
   const { estado, datos } = await api("api/mensaje", { texto });
   espera.remove();
